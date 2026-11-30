@@ -3,7 +3,9 @@
 // Progresión: conserva la técnica y el recorrido. Sube el mínimo incremento disponible cuando completes todas las series al objetivo con RIR 1–2. Si no lo consigues, repite la carga en la siguiente sesión.
 // Opcional: hombros, brazos y abdomen si estás recuperado. Prioriza las cuatro sesiones base.
 
-// Adaptación Oriol 30/11/2026: recuperadas las cuatro sesiones base y la quinta opcional previas. Únicos cambios de ejercicios: press militar en máquina → press militar con barra de pie; tríceps en polea con barra → cuerda. Se conservan series, repeticiones, descansos y técnicas originales. CrossFit externo, sin añadir sesiones al plan; coordinar recuperación y evitar acumular días duros del mismo patrón.
+// Adaptación Oriol 30/11/2026: recuperadas las cuatro sesiones base y la quinta opcional previas. Ajustes del día de empuje: press militar en máquina → press militar con barra de pie; tríceps en polea con barra → cuerda. Se conservan series, repeticiones, descansos y técnicas originales. CrossFit externo, sin añadir sesiones al plan; coordinar recuperación y evitar acumular días duros del mismo patrón.
+
+// Complementarios renovados 30/11/2026: día 2 sit up con disco → crunch en polea; día 3 martillo con cuerda → mancuernas; día 4 jalón neutro → prono; día 5 curl araña → Scott con barra Z. Series, repeticiones, descansos y técnicas conservados.
 
 const workoutData = {
   "dia1": {
@@ -139,13 +141,13 @@ const workoutData = {
       },
       {
         "order": 6,
-        "name": "Sit Up Abdominal con Disco",
+        "name": "Crunch en Polea Alta",
         "sets": 3,
         "reps": "12",
         "rest": "60s",
-        "notes": "Progresión de carga solo si mantienes el control.",
-        "videoUrl": "https://www.youtube.com/shorts/GHLO76YCyHE",
-        "imageUrl": "https://i.ytimg.com/vi/GHLO76YCyHE/mqdefault.jpg"
+        "notes": "Flexiona el tronco sin tirar de los brazos; controla el regreso.",
+        "videoUrl": "https://youtube.com/shorts/H9QSO6XBRkA",
+        "imageUrl": "https://i.ytimg.com/vi/H9QSO6XBRkA/mqdefault.jpg"
       }
     ]
   },
@@ -214,13 +216,13 @@ const workoutData = {
       },
       {
         "order": 7,
-        "name": "Curl Martillo con Cuerda en Polea Baja",
+        "name": "Curl Martillo con Mancuernas",
         "sets": 3,
         "reps": "10",
         "rest": "75s",
-        "notes": "Acaba con una repetición limpia en recámara.",
-        "videoUrl": "https://www.youtube.com/shorts/fSTgTQr1WCk",
-        "imageUrl": "https://i.ytimg.com/vi/fSTgTQr1WCk/mqdefault.jpg"
+        "notes": "Mantén agarre neutro, codos estables y evita balancearte.",
+        "videoUrl": "https://youtu.be/fcFsPoJY9lg",
+        "imageUrl": "https://i.ytimg.com/vi/fcFsPoJY9lg/mqdefault.jpg"
       }
     ]
   },
@@ -269,13 +271,13 @@ const workoutData = {
       },
       {
         "order": 5,
-        "name": "Jalón al Pecho Neutro en Polea",
+        "name": "Jalón al Pecho en Polea",
         "sets": 3,
         "reps": "10",
         "rest": "90s",
-        "notes": "Referencia de la P24. Trabaja en series rectas.",
-        "videoUrl": "https://youtu.be/5YzMH2KkMHc",
-        "imageUrl": "https://i.ytimg.com/vi/5YzMH2KkMHc/mqdefault.jpg"
+        "notes": "Agarre prono y recorrido cómodo; evita llevar la barra detrás de la cabeza.",
+        "videoUrl": "https://youtu.be/GYIhmy1P4vY",
+        "imageUrl": "https://i.ytimg.com/vi/GYIhmy1P4vY/mqdefault.jpg"
       },
       {
         "order": 6,
@@ -337,13 +339,13 @@ const workoutData = {
       },
       {
         "order": 4,
-        "name": "Curl Araña con Barra Z",
+        "name": "Curl Scott con Barra Z",
         "sets": 3,
         "reps": "12",
         "rest": "75s",
-        "notes": "Mantén el apoyo y evita el balanceo.",
-        "videoUrl": "https://www.youtube.com/shorts/ZGa2E8bi9Eg",
-        "imageUrl": "https://i.ytimg.com/vi/ZGa2E8bi9Eg/mqdefault.jpg"
+        "notes": "Mantén el brazo apoyado y controla el descenso sin forzar la extensión del codo.",
+        "videoUrl": "https://www.youtube.com/watch?v=-Rzppjmt6ag",
+        "imageUrl": "https://i.ytimg.com/vi/-Rzppjmt6ag/mqdefault.jpg"
       },
       {
         "order": 5,
