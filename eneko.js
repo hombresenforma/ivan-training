@@ -26,7 +26,7 @@ const workoutData = {
         "order": 2,
         "name": "Dominadas con Peso Corporal",
         "sets": 4,
-        "reps": "5",
+        "reps": "9, 8, 7, 6",
         "rest": "150s",
         "videoUrl": "https://www.youtube.com/shorts/pb-14sP_R4M",
         "notes": "Repeticiones limpias, sin balanceo. Dejar 1-2 repeticiones en reserva; no forzar repeticiones incompletas ni llegar al fallo. Si una serie no sale, ampliar el descanso antes de la siguiente.",
