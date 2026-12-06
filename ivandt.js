@@ -1,12 +1,24 @@
 // Titulo: IVAN_DT_PUSH_PULL_MAS_ANTERIORES
-// Notas: Dos sesiones nuevas al principio: Push y Pull. Básico 3 series a 7, 7, 12; segundo ejercicio 3x10; tercero 3x8; unilateral 2x8; brazo aislado 3x10; superserie final 3x12. Estimación 45-55 minutos por sesión con aproximaciones y descansos.
-// Rutinas anteriores conservadas íntegramente, ahora en días 3 a 6.
-// Configurado 06/12/2026. Ejercicios de lumbar con recorrido y carga controlados; sin forzar si reaparece la sobrecarga anotada.
+// Notas: Dos sesiones nuevas al principio: Push y Pull; cuatro rutinas anteriores conservadas íntegramente en días 3 a 6.
+// Push: calentamiento aducción 2x12; fondos 7,7,12; hack 3x10; inclinado 3x8; militar unilateral 2x8; curl barra 3x10; cruces + curl martillo en polea 3x12.
+// Pull: calentamiento femoral sentado 2x12; dominadas supinas 3x8; rumano con barra 3x10; remo T 7,7,12; remo diagonal unilateral 2x8; francés 3x10; pull over + tríceps en polea 3x12.
+// Alternativas solicitadas incorporadas. Duración estimada: 45-60 minutos, con calentamiento, aproximaciones y descansos. Actualizado 06/12/2026.
 
 const workoutData = {
   "dia1": {
     "name": "Push",
     "exercises": [
+      {
+        "name": "Aducción de Piernas en Máquina",
+        "videoUrl": "https://www.youtube.com/shorts/7TPklhKZRrc",
+        "imageUrl": "https://i.ytimg.com/vi/7TPklhKZRrc/mqdefault.jpg",
+        "notes": "Calentamiento con carga ligera, sin fatigar. ",
+        "isWarmup": true,
+        "sets": 2,
+        "reps": "12",
+        "rest": "60s",
+        "order": 1
+      },
       {
         "name": "Fondos en Paralelas Lastrados",
         "sets": 3,
@@ -15,7 +27,7 @@ const workoutData = {
         "videoUrl": "https://www.youtube.com/shorts/xsnhvnyl70I",
         "imageUrl": "https://i.ytimg.com/vi/xsnhvnyl70I/mqdefault.jpg",
         "notes": "Realizar aproximaciones progresivas antes de las series efectivas. Reducir el lastre para la última serie de 12, conservando el recorrido y el control.",
-        "order": 1
+        "order": 2
       },
       {
         "name": "Sentadilla Posterior en Máquina Jaca",
@@ -25,7 +37,7 @@ const workoutData = {
         "videoUrl": "https://youtube.com/shorts/KII1KHKgr8o",
         "imageUrl": "https://i.ytimg.com/vi/KII1KHKgr8o/mqdefault.jpg",
         "notes": "Aproximaciones progresivas antes de la carga de trabajo.",
-        "order": 2
+        "order": 3
       },
       {
         "name": "Press Inclinado con Mancuernas",
@@ -35,7 +47,7 @@ const workoutData = {
         "videoUrl": "https://youtu.be/ZE4M73kXB5A",
         "imageUrl": "https://i.ytimg.com/vi/ZE4M73kXB5A/mqdefault.jpg",
         "notes": "",
-        "order": 3
+        "order": 4
       },
       {
         "name": "Press Militar Unilat de Pie con Mancuerna/KTB",
@@ -45,7 +57,7 @@ const workoutData = {
         "videoUrl": "https://www.youtube.com/shorts/vIK0qkXP_f0",
         "imageUrl": "https://i.ytimg.com/vi/vIK0qkXP_f0/mqdefault.jpg",
         "notes": "Usar mancuerna. Completar ambos brazos antes del descanso; mantener pelvis y caja torácica estables.",
-        "order": 4
+        "order": 5
       },
       {
         "name": "Curl con Barra Recta",
@@ -55,7 +67,7 @@ const workoutData = {
         "videoUrl": "https://youtu.be/0TjnWWqQfUw",
         "imageUrl": "https://i.ytimg.com/vi/0TjnWWqQfUw/mqdefault.jpg",
         "notes": "",
-        "order": 5
+        "order": 6
       },
       {
         "name": "Cruces en Polea Alta",
@@ -86,7 +98,7 @@ const workoutData = {
             "subOrder": 2
           }
         ],
-        "order": 6
+        "order": 7
       }
     ]
   },
@@ -94,24 +106,15 @@ const workoutData = {
     "name": "Pull",
     "exercises": [
       {
-        "name": "Remo en Máquina T Agarre Abierto",
-        "sets": 3,
-        "reps": "7, 7, 12",
-        "rest": "120s",
-        "videoUrl": "https://youtube.com/shorts/_XOaMY5NumY",
-        "imageUrl": "https://i.ytimg.com/vi/_XOaMY5NumY/mqdefault.jpg",
-        "notes": "Preferir el apoyo de pecho disponible en la máquina. Realizar aproximaciones progresivas y reducir la carga para la última serie de 12.",
+        "name": "Curl Femoral Sentado en Máquina",
+        "videoUrl": "https://www.youtube.com/shorts/2fXW4I08ov4",
+        "imageUrl": "https://i.ytimg.com/vi/2fXW4I08ov4/mqdefault.jpg",
+        "notes": "Calentamiento con carga ligera, sin fatigar. ",
+        "isWarmup": true,
+        "sets": 2,
+        "reps": "12",
+        "rest": "60s",
         "order": 1
-      },
-      {
-        "name": "Peso Muerto Rumano con Mancuernas/KTB",
-        "sets": 3,
-        "reps": "10",
-        "rest": "120s",
-        "videoUrl": "https://www.youtube.com/shorts/SMll4DOYvEs",
-        "imageUrl": "https://i.ytimg.com/vi/SMll4DOYvEs/mqdefault.jpg",
-        "notes": "Espalda recta en todo momento Usar mancuernas. Realizar aproximaciones antes de las series efectivas y detener la bajada antes de perder la posición lumbar.",
-        "order": 2
       },
       {
         "name": "Dominadas Supinas",
@@ -121,7 +124,27 @@ const workoutData = {
         "videoUrl": "https://www.youtube.com/shorts/0TwqeC7fH8Y",
         "imageUrl": "https://i.ytimg.com/vi/0TwqeC7fH8Y/mqdefault.jpg",
         "notes": "Controlar la bajada y evitar balanceos. Ajustar asistencia o lastre solo si hace falta para completar el objetivo con buena ejecución.",
+        "order": 2
+      },
+      {
+        "name": "Peso Muerto Rumano con Barra",
+        "sets": 3,
+        "reps": "10",
+        "rest": "120s",
+        "videoUrl": "https://youtu.be/R7FKam5GyNw",
+        "imageUrl": "https://i.ytimg.com/vi/R7FKam5GyNw/mqdefault.jpg",
+        "notes": "Baja lo que te permita tu movilidad de cadera (Espalda completamente recta). Realizar aproximaciones antes de las series efectivas, con carga y recorrido controlados.",
         "order": 3
+      },
+      {
+        "name": "Remo en Máquina T Agarre Abierto",
+        "sets": 3,
+        "reps": "7, 7, 12",
+        "rest": "120s",
+        "videoUrl": "https://youtube.com/shorts/_XOaMY5NumY",
+        "imageUrl": "https://i.ytimg.com/vi/_XOaMY5NumY/mqdefault.jpg",
+        "notes": "Preferir el apoyo de pecho disponible en la máquina. Realizar aproximaciones progresivas y reducir la carga para la última serie de 12.",
+        "order": 4
       },
       {
         "name": "Remo Diagonal Unilat en Polea Alta",
@@ -131,7 +154,7 @@ const workoutData = {
         "videoUrl": "https://youtube.com/shorts/ikKQhcynKmg",
         "imageUrl": "https://i.ytimg.com/vi/ikKQhcynKmg/mqdefault.jpg",
         "notes": "Completar ambos brazos antes del descanso; sin rotar el tronco.",
-        "order": 4
+        "order": 5
       },
       {
         "name": "Press Francés con Barra Z en Banco Inclinado",
@@ -141,7 +164,7 @@ const workoutData = {
         "videoUrl": "https://youtu.be/hFk6xzt1DWM",
         "imageUrl": "https://i.ytimg.com/vi/hFk6xzt1DWM/mqdefault.jpg",
         "notes": "",
-        "order": 5
+        "order": 6
       },
       {
         "name": "Pull Over en Polea Alta",
@@ -172,7 +195,7 @@ const workoutData = {
             "subOrder": 2
           }
         ],
-        "order": 6
+        "order": 7
       }
     ]
   },
@@ -618,4 +641,53 @@ const workoutData = {
   }
 };
 
-const exerciseAlternatives = {};
+const exerciseAlternatives = {
+  "Sentadilla Posterior en Máquina Jaca": [
+    {
+      "name": "Sentadilla Trasera con Barra",
+      "videoUrl": "https://youtu.be/FK5XU_gaxAE",
+      "imageUrl": "https://i.ytimg.com/vi/FK5XU_gaxAE/mqdefault.jpg",
+      "notes": ""
+    }
+  ],
+  "Press Inclinado con Mancuernas": [
+    {
+      "name": "Press Banca Inclinado en Multipower",
+      "videoUrl": "https://youtu.be/3GS7EjN7KSk",
+      "imageUrl": "https://i.ytimg.com/vi/3GS7EjN7KSk/mqdefault.jpg",
+      "notes": ""
+    }
+  ],
+  "Press Militar Unilat de Pie con Mancuerna/KTB": [
+    {
+      "name": "Press Militar Sentado con Mancuernas",
+      "videoUrl": "https://www.youtube.com/watch?v=_IMpMCr87Cg",
+      "imageUrl": "https://i.ytimg.com/vi/_IMpMCr87Cg/mqdefault.jpg",
+      "notes": ""
+    }
+  ],
+  "Curl con Barra Recta": [
+    {
+      "name": "Curl Scott con Barra Z",
+      "videoUrl": "https://www.youtube.com/watch?v=-Rzppjmt6ag",
+      "imageUrl": "https://i.ytimg.com/vi/-Rzppjmt6ag/mqdefault.jpg",
+      "notes": ""
+    }
+  ],
+  "Remo en Máquina T Agarre Abierto": [
+    {
+      "name": "Remo Unilat con Mancuerna/KTB (Explicado)",
+      "videoUrl": "https://youtu.be/uH9Hg4nWOG8",
+      "imageUrl": "https://i.ytimg.com/vi/uH9Hg4nWOG8/mqdefault.jpg",
+      "notes": ""
+    }
+  ],
+  "Peso Muerto Rumano con Barra": [
+    {
+      "name": "Prensa Inclinada en Máquina de Discos",
+      "videoUrl": "https://www.youtube.com/shorts/je1QdJdvAN0",
+      "imageUrl": "https://i.ytimg.com/vi/je1QdJdvAN0/mqdefault.jpg",
+      "notes": ""
+    }
+  ]
+};
