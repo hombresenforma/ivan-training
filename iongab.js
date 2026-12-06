@@ -1,4 +1,4 @@
-// Titulo: P5_3D_TPFB_1
+// Titulo: P5_3D_TPFB_2
 
 const workoutData = {
     "dia1": {
@@ -35,8 +35,8 @@ const workoutData = {
             {
                 order: 2,
                 name: "Remo Abierto en Máquina",
-                sets: 3,
-                reps: "8-10",
+                sets: 4,
+                reps: "12",
                 rest: "60s",
                 notes: "-Mantener retracción escapular, extensión completa de los codos",
                 videoUrl: "https://youtube.com/shorts/h_meCpwdm-8?feature=share",
@@ -77,7 +77,7 @@ const workoutData = {
                 name: "Ejercicio por tiempo",
                 isSuperset: true,
                 circuitDetails: {
-                    totalRounds: 3,
+                    totalRounds: 4,
                     restBetweenExercisesSeconds: 0,
                     restBetweenRoundsSeconds: 60
                 },
@@ -166,8 +166,8 @@ const workoutData = {
             {
                 order: 2,
                 name: "Prensa Inclinada en Máquina de Discos",
-                sets: 3,
-                reps: "8-10",
+                sets: 4,
+                reps: "12",
                 rest: "90s",
                 notes: "",
                 videoUrl: "https://www.youtube.com/shorts/je1QdJdvAN0",
@@ -209,7 +209,7 @@ const workoutData = {
                 isSuperset: true,
                 isEMOM: true,
                 emomDetails: {
-                    totalIntervals: 3,
+                    totalIntervals: 4,
                     workIntervalSeconds: 60
                 },
                 items: [
@@ -250,7 +250,7 @@ const workoutData = {
                         name: "Worm",
                         subOrder: 1,
                         sets: 2,
-                        reps: "5",
+                        reps: "6",
                         isSupersetStart: true,
                         videoUrl: "https://www.youtube.com/watch?v=irBHRDg7ZHU",
                         imageUrl: "https://i.ytimg.com/vi/irBHRDg7ZHU/mqdefault.jpg"
@@ -259,7 +259,7 @@ const workoutData = {
                         name: "Face Pull con KTB",
                         subOrder: 2,
                         sets: 2,
-                        reps: "10",
+                        reps: "12",
                         rest: "30s",
                         videoUrl: "https://www.youtube.com/shorts/RIS2s-UkKOk",
                         imageUrl: "https://i.ytimg.com/vi/RIS2s-UkKOk/mqdefault.jpg"
@@ -316,7 +316,7 @@ const workoutData = {
                         name: "Plancha - Lateral",
                         subOrder: 2,
                         sets: 3,
-                        reps: "20s",
+                        reps: "30s",
                         videoUrl: "https://youtu.be/IBlAMf7LYvI",
                         imageUrl: "https://i.ytimg.com/vi/IBlAMf7LYvI/mqdefault.jpg"
                     },
@@ -324,7 +324,7 @@ const workoutData = {
                         name: "Plancha - Normal",
                         subOrder: 3,
                         sets: 3,
-                        reps: "20s",
+                        reps: "30s",
                         notes: "Mantener espalda recta y glúteo apretado (retroversión de cadera)",
                         rest: "90s",
                         videoUrl: "https://youtu.be/DQ4wYExQRJo",
@@ -343,7 +343,7 @@ const workoutData = {
                     {
                         name: "Remo con Barra",
                         subOrder: 1,
-                        sets: 3,
+                        sets: 4,
                         reps: "12",
                         isSupersetStart: true,
                         videoUrl: "https://youtu.be/MjnZ52mZgT0",
@@ -352,7 +352,7 @@ const workoutData = {
                     {
                         name: "Curl Martillo Alterno Sentado con Mancuernas",
                         subOrder: 2,
-                        sets: 3,
+                        sets: 4,
                         reps: "12",
                         notes: "En caso de no tener el banco cerca lo puedes hacer de pie",
                         rest: "90s",
