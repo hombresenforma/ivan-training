@@ -3,6 +3,7 @@
 // Progresión: en las series rectas, aumenta la carga en el siguiente entrenamiento cuando completes todas las series con técnica estable y RIR 1–2. En la pirámide sube la carga hasta la tercera serie y repite el peso en la cuarta si conservas ese margen.
 // Opcional: hombros, brazos y abdomen si estás recuperado. Prioriza las cuatro sesiones base.
 
+// Refresh 07/12/2026 autorizado: variantes en los cinco días; básicos, series, objetivos, descansos y técnicas especiales conservados.
 const workoutData = {
   "dia1": {
     "name": "Empuje · carga",
@@ -39,13 +40,13 @@ const workoutData = {
       },
       {
         "order": 4,
-        "name": "Press Militar en Máquina",
+        "name": "Press Militar Sentado con Mancuernas",
         "sets": 3,
         "reps": "8",
         "rest": "90s",
-        "notes": "Ajusta el asiento y mantén la espalda apoyada. Empuja por encima de la cabeza con control, sin compensar arqueando la zona lumbar. Pausa breve abajo, sin rebote.",
-        "videoUrl": "https://www.youtube.com/shorts/48CmkF61E7M",
-        "imageUrl": "https://i.ytimg.com/vi/48CmkF61E7M/mqdefault.jpg"
+        "notes": "Mantén el tronco estable, sin impulso. RIR 1–2.",
+        "videoUrl": "https://www.youtube.com/watch?v=_IMpMCr87Cg",
+        "imageUrl": "https://i.ytimg.com/vi/_IMpMCr87Cg/mqdefault.jpg"
       },
       {
         "name": "Cruces en Polea Alta",
@@ -82,13 +83,13 @@ const workoutData = {
       },
       {
         "order": 6,
-        "name": "Extensión de Tríceps en Polea con Barra",
+        "name": "Extensión de Tríceps en Polea con Cuerda",
         "sets": 3,
         "reps": "12",
         "rest": "75s",
-        "notes": "Sujeta la barra de la polea alta en pronación. Extiende los codos llevando la barra hacia abajo, manteniendo los brazos junto al torso y sin balancearte. Controla la vuelta. Mantén los codos fijos.",
-        "videoUrl": "https://www.youtube.com/watch?v=mcae9hNQn50",
-        "imageUrl": "https://i.ytimg.com/vi/mcae9hNQn50/mqdefault.jpg"
+        "notes": "Codos estables y sin balanceos.",
+        "videoUrl": "https://youtube.com/shorts/Eqi6CSuPbUQ",
+        "imageUrl": "https://i.ytimg.com/vi/Eqi6CSuPbUQ/mqdefault.jpg"
       }
     ]
   },
@@ -117,13 +118,13 @@ const workoutData = {
       },
       {
         "order": 3,
-        "name": "Sentadilla Búlgara en Multipower",
+        "name": "Zancada Trasera Alterna con Mancuernas/KTB",
         "sets": 4,
         "reps": "10, 8, 6, 6",
         "rest": "120s",
-        "notes": "Completa ambos lados antes del descanso. Aumenta la carga en las tres primeras series. Mantén la de la tercera en la cuarta si puedes completar las 6 repeticiones con 1–2 en recámara. Ajusta si pierdes el recorrido o el margen.",
-        "videoUrl": "https://www.youtube.com/watch?v=UHoRtCnxuXI",
-        "imageUrl": "https://i.ytimg.com/vi/UHoRtCnxuXI/mqdefault.jpg"
+        "notes": "Completa las repeticiones indicadas con cada pierna; el objetivo numérico se conserva. Carga ascendente en 10, 8, 6, 6, manteniendo RIR 1–2. Ajusta la carga al cambio de ejercicio.",
+        "videoUrl": "https://www.youtube.com/watch?v=Kzv73cEkTq4",
+        "imageUrl": "https://i.ytimg.com/vi/Kzv73cEkTq4/mqdefault.jpg"
       },
       {
         "order": 4,
@@ -192,13 +193,13 @@ const workoutData = {
       },
       {
         "order": 4,
-        "name": "Remo Unilat Sentado en Polea Media",
+        "name": "Remo Seal con Mancuernas",
         "sets": 3,
         "reps": "10",
         "rest": "90s",
-        "notes": "Completa ambos lados antes del descanso.",
-        "videoUrl": "https://youtube.com/shorts/kjbRoWIl7eI",
-        "imageUrl": "https://i.ytimg.com/vi/kjbRoWIl7eI/mqdefault.jpg"
+        "notes": "Trata de despegar el pecho al final del movimiento Mantén el pecho apoyado y registra la carga; no uses impulso.",
+        "videoUrl": "https://www.youtube.com/shorts/6tLfn99dO8o",
+        "imageUrl": "https://i.ytimg.com/vi/6tLfn99dO8o/mqdefault.jpg"
       },
       {
         "name": "Face Pull al Cuello en Polea Alta",
@@ -287,13 +288,13 @@ const workoutData = {
       },
       {
         "order": 5,
-        "name": "Jalón al Pecho Neutro en Polea",
+        "name": "Jalón al Pecho Unilateral con Polea",
         "sets": 3,
         "reps": "10",
         "rest": "90s",
-        "notes": "Referencia de la P24. Trabaja en series rectas.",
-        "videoUrl": "https://youtu.be/5YzMH2KkMHc",
-        "imageUrl": "https://i.ytimg.com/vi/5YzMH2KkMHc/mqdefault.jpg"
+        "notes": "Completa ambos lados antes del descanso. No gires el tronco.",
+        "videoUrl": "https://youtu.be/fxMPLrCpzeA",
+        "imageUrl": "https://i.ytimg.com/vi/fxMPLrCpzeA/mqdefault.jpg"
       },
       {
         "order": 6,
@@ -355,13 +356,13 @@ const workoutData = {
       },
       {
         "order": 4,
-        "name": "Curl Araña con Barra Z",
+        "name": "Curl Scott con Barra Z",
         "sets": 3,
         "reps": "12",
         "rest": "75s",
-        "notes": "Mantén el apoyo y evita el balanceo.",
-        "videoUrl": "https://www.youtube.com/shorts/ZGa2E8bi9Eg",
-        "imageUrl": "https://i.ytimg.com/vi/ZGa2E8bi9Eg/mqdefault.jpg"
+        "notes": "Mantén el apoyo y controla el descenso.",
+        "videoUrl": "https://www.youtube.com/watch?v=-Rzppjmt6ag",
+        "imageUrl": "https://i.ytimg.com/vi/-Rzppjmt6ag/mqdefault.jpg"
       },
       {
         "order": 5,
