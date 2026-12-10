@@ -156,18 +156,18 @@ const workoutData = {
       },
       {
         "order": 3,
-        "name": "Remo en Máquina T Agarre Estrecho",
+        "name": "Remo Gironda en Polea",
         "isSuperset": true,
         "items": [
           {
-            "name": "Remo en Máquina T Agarre Estrecho",
+            "name": "Remo Gironda en Polea",
             "subOrder": 1,
             "sets": 3,
             "reps": "10",
             "isSupersetStart": true,
-            "videoUrl": "https://youtube.com/shorts/_XOaMY5NumY",
-            "imageUrl": "https://i.ytimg.com/vi/_XOaMY5NumY/mqdefault.jpg",
-            "notes": "Conserva apoyo y recorrido; no tires con un lado antes que el otro."
+            "videoUrl": "https://youtube.com/shorts/11xkWdyYWus",
+            "imageUrl": "https://i.ytimg.com/vi/11xkWdyYWus/mqdefault.jpg",
+            "notes": "Mantén los pies apoyados y el tronco estable; no tires con un lado antes que el otro."
           },
           {
             "name": "Remo Seal con Mancuernas",
@@ -181,8 +181,8 @@ const workoutData = {
           }
         ],
         "notes": "",
-        "videoUrl": "https://youtube.com/shorts/_XOaMY5NumY",
-        "imageUrl": "https://i.ytimg.com/vi/_XOaMY5NumY/mqdefault.jpg"
+        "videoUrl": "https://youtube.com/shorts/11xkWdyYWus",
+        "imageUrl": "https://i.ytimg.com/vi/11xkWdyYWus/mqdefault.jpg"
       },
       {
         "order": 4,
