@@ -1,7 +1,8 @@
 // Titulo: IVAN_DT_4D_TRACCION_EMPUJE_1
-// Notas: Calentamiento en superserie 2x12 (60s); básico con objetivos por serie 7,7,12 (120s); accesorios con series y repeticiones indicadas en cada día; superserie final 3x12 (60s). Tracción 2 tiene cuatro ejercicios individuales: remo T, sentadilla trasera con barra, curl Scott y extensión de cuádriceps.
-
-// Orden semanal: Tracción 1, Empuje 1, Tracción 2, Empuje 2.
+// Notas: cuatro días en gimnasio, Tracción 1 / Empuje 1 / Tracción 2 / Empuje 2. Calentamientos en superserie 2x12 (60s); primer básico 7,7,12 (120s); accesorios y superseries finales de tres vueltas según cada ejercicio.
+// Notas: Adaptación Jorge 10/12/2026: remo Gironda -> remo T estrecho 4x8; tríceps unilateral en polea 3x12; laterales en polea 3x15; jalón neutro 3x12; cuádriceps 4x12; press francés inclinado 3x10 y aperturas inclinadas 3x15.
+// Notas: DROPSET real en la última serie de remo T estrecho, laterales en polea y extensión de cuádriceps. Una bajada de carga del 15–20 %, hasta fallo técnico sin compensaciones.
+// Notas: Todos los ejercicios, series, objetivos y descansos de bíceps se conservan; primeros básicos, calentamientos y descansos originales sin cambios.
 
 const workoutData = {
     "dia1": {
@@ -62,14 +63,17 @@ const workoutData = {
                 "order": 3
             },
             {
-                "name": "Remo Gironda en Polea",
-                "sets": 3,
-                "reps": "10",
+                "name": "Remo en Máquina T Agarre Estrecho",
+                "sets": 4,
+                "reps": "8",
                 "rest": "90s",
-                "notes": "",
-                "videoUrl": "https://youtube.com/shorts/11xkWdyYWus",
-                "imageUrl": "https://i.ytimg.com/vi/11xkWdyYWus/mqdefault.jpg",
-                "order": 4
+                "notes": "Solo en la última serie: completa el objetivo, reduce la carga un 15–20 % y continúa sin descanso hasta el fallo técnico, sin perder el recorrido ni compensar. Una sola bajada de peso.",
+                "videoUrl": "https://youtube.com/shorts/_XOaMY5NumY",
+                "imageUrl": "https://i.ytimg.com/vi/_XOaMY5NumY/mqdefault.jpg",
+                "order": 4,
+                "setTechniques": {
+                    "4": "DROPSET"
+                }
             },
             {
                 "name": "Curl de Bíceps Apoyado en Banco con Mancuernas",
@@ -107,7 +111,7 @@ const workoutData = {
                         "subOrder": 2
                     }
                 ],
-                "notes": "Completa ambos ejercicios seguidos y descansa 60 segundos al terminar la pareja. Dos vueltas.",
+                "notes": "Completa ambos ejercicios seguidos y descansa 60 segundos al terminar la pareja. Tres vueltas. Respeta las repeticiones y técnicas indicadas en cada ejercicio.",
                 "videoUrl": "https://www.youtube.com/shorts/fSTgTQr1WCk",
                 "imageUrl": "https://i.ytimg.com/vi/fSTgTQr1WCk/mqdefault.jpg",
                 "order": 6
@@ -182,13 +186,13 @@ const workoutData = {
                 "order": 4
             },
             {
-                "name": "Press Francés con Barra Z en Banco Inclinado",
+                "name": "Extensión de Tríceps Unilat en Polea",
                 "sets": 3,
-                "reps": "8",
+                "reps": "12",
                 "rest": "90s",
-                "notes": "",
-                "videoUrl": "https://youtu.be/hFk6xzt1DWM",
-                "imageUrl": "https://i.ytimg.com/vi/hFk6xzt1DWM/mqdefault.jpg",
+                "notes": "Completa el objetivo con cada brazo.",
+                "videoUrl": "https://youtube.com/shorts/yH6WAUNKO6c",
+                "imageUrl": "https://i.ytimg.com/vi/yH6WAUNKO6c/mqdefault.jpg",
                 "order": 5
             },
             {
@@ -198,13 +202,16 @@ const workoutData = {
                     {
                         "name": "Elevaciones Laterales en Polea",
                         "sets": 3,
-                        "reps": "12",
+                        "reps": "15",
                         "rest": "",
-                        "notes": "",
+                        "notes": "Solo en la última serie: completa el objetivo, reduce la carga un 15–20 % y continúa sin descanso hasta el fallo técnico, sin perder el recorrido ni compensar. Una sola bajada de peso.",
                         "videoUrl": "https://youtu.be/UxII1sPTa9U",
                         "imageUrl": "https://i.ytimg.com/vi/UxII1sPTa9U/mqdefault.jpg",
                         "subOrder": 1,
-                        "isSupersetStart": true
+                        "isSupersetStart": true,
+                        "setTechniques": {
+                            "3": "DROPSET"
+                        }
                     },
                     {
                         "name": "Extensión de Tríceps en Polea con Cuerda",
@@ -217,7 +224,7 @@ const workoutData = {
                         "subOrder": 2
                     }
                 ],
-                "notes": "Completa ambos ejercicios seguidos y descansa 60 segundos al terminar la pareja. Dos vueltas.",
+                "notes": "Completa ambos ejercicios seguidos y descansa 60 segundos al terminar la pareja. Tres vueltas. Respeta las repeticiones y técnicas indicadas en cada ejercicio.",
                 "videoUrl": "https://youtu.be/UxII1sPTa9U",
                 "imageUrl": "https://i.ytimg.com/vi/UxII1sPTa9U/mqdefault.jpg",
                 "order": 6
@@ -293,26 +300,29 @@ const workoutData = {
             },
             {
                 "name": "Extensión de Cuádriceps en Máquina",
-                "sets": 3,
+                "sets": 4,
                 "reps": "12",
                 "rest": "90s",
-                "notes": "Movimiento controlado y recorrido cómodo, sin rebotes ni bloqueo brusco de la rodilla.",
+                "notes": "Movimiento controlado y recorrido cómodo, sin rebotes ni bloqueo brusco de la rodilla. Solo en la última serie: completa el objetivo, reduce la carga un 15–20 % y continúa sin descanso hasta el fallo técnico, sin perder el recorrido ni compensar. Una sola bajada de peso.",
                 "videoUrl": "https://www.youtube.com/watch?v=k1Nn0cJOMng",
                 "imageUrl": "https://i.ytimg.com/vi/k1Nn0cJOMng/mqdefault.jpg",
-                "order": 5
+                "order": 5,
+                "setTechniques": {
+                    "4": "DROPSET"
+                }
             },
             {
-                "name": "Jalón al Pecho en Polea",
+                "name": "Jalón al Pecho Neutro en Polea",
                 "isSuperset": true,
                 "items": [
                     {
-                        "name": "Jalón al Pecho en Polea",
+                        "name": "Jalón al Pecho Neutro en Polea",
                         "sets": 3,
                         "reps": "12",
                         "rest": "",
                         "notes": "",
-                        "videoUrl": "https://youtu.be/GYIhmy1P4vY",
-                        "imageUrl": "https://i.ytimg.com/vi/GYIhmy1P4vY/mqdefault.jpg",
+                        "videoUrl": "https://youtu.be/5YzMH2KkMHc",
+                        "imageUrl": "https://i.ytimg.com/vi/5YzMH2KkMHc/mqdefault.jpg",
                         "subOrder": 1,
                         "isSupersetStart": true
                     },
@@ -327,9 +337,9 @@ const workoutData = {
                         "subOrder": 2
                     }
                 ],
-                "notes": "Completa ambos ejercicios seguidos y descansa 60 segundos al terminar la pareja. Dos vueltas.",
-                "videoUrl": "https://youtu.be/GYIhmy1P4vY",
-                "imageUrl": "https://i.ytimg.com/vi/GYIhmy1P4vY/mqdefault.jpg",
+                "notes": "Completa ambos ejercicios seguidos y descansa 60 segundos al terminar la pareja. Tres vueltas. Respeta las repeticiones y técnicas indicadas en cada ejercicio.",
+                "videoUrl": "https://youtu.be/5YzMH2KkMHc",
+                "imageUrl": "https://i.ytimg.com/vi/5YzMH2KkMHc/mqdefault.jpg",
                 "order": 6
             }
         ]
@@ -402,13 +412,13 @@ const workoutData = {
                 "order": 4
             },
             {
-                "name": "Extensión de Tríceps en Polea con Barra",
+                "name": "Press Francés con Barra Z en Banco Inclinado",
                 "sets": 3,
-                "reps": "8",
+                "reps": "10",
                 "rest": "90s",
-                "notes": "Sujeta la barra de la polea alta en pronación. Extiende los codos llevando la barra hacia abajo, manteniendo los brazos junto al torso y sin balancearte. Controla la vuelta.",
-                "videoUrl": "https://www.youtube.com/watch?v=mcae9hNQn50",
-                "imageUrl": "https://i.ytimg.com/vi/mcae9hNQn50/mqdefault.jpg",
+                "notes": "",
+                "videoUrl": "https://youtu.be/hFk6xzt1DWM",
+                "imageUrl": "https://i.ytimg.com/vi/hFk6xzt1DWM/mqdefault.jpg",
                 "order": 5
             },
             {
@@ -427,17 +437,17 @@ const workoutData = {
                         "isSupersetStart": true
                     },
                     {
-                        "name": "Press Cerrado en Banco Inclinado con Mancuernas",
+                        "name": "Aperturas en Banco Inclinado con Mancuernas",
                         "sets": 3,
-                        "reps": "12",
+                        "reps": "15",
                         "rest": "60s",
                         "notes": "",
-                        "videoUrl": "https://youtu.be/tdh7LSxUj1s",
-                        "imageUrl": "https://i.ytimg.com/vi/tdh7LSxUj1s/mqdefault.jpg",
+                        "videoUrl": "https://youtu.be/Lx8d28YlcbQ",
+                        "imageUrl": "https://i.ytimg.com/vi/Lx8d28YlcbQ/mqdefault.jpg",
                         "subOrder": 2
                     }
                 ],
-                "notes": "Completa ambos ejercicios seguidos y descansa 60 segundos al terminar la pareja. Dos vueltas.",
+                "notes": "Completa ambos ejercicios seguidos y descansa 60 segundos al terminar la pareja. Tres vueltas. Respeta las repeticiones y técnicas indicadas en cada ejercicio.",
                 "videoUrl": "https://youtu.be/rhmW_fhB4cs",
                 "imageUrl": "https://i.ytimg.com/vi/rhmW_fhB4cs/mqdefault.jpg",
                 "order": 6
