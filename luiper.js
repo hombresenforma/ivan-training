@@ -1,4 +1,4 @@
-// Titulo: P9_3D_FULLBODY_1
+// Titulo: P9_3D_FULLBODY_2
 
 const workoutData = {
     "dia1": {
@@ -7,7 +7,7 @@ const workoutData = {
             {
                 order: 1,
                 name: "Press Banca Inclinado en Multipower",
-                sets: 3,
+                sets: 4,
                 reps: "8",
                 rest: "120s",
                 notes: "",
@@ -63,7 +63,7 @@ const workoutData = {
                         name: "Fondos en Paralelas con Peso Corporal",
                         subOrder: 1,
                         sets: 3,
-                        reps: "10",
+                        reps: "12",
                         isSupersetStart: true,
                         videoUrl: "https://youtube.com/shorts/om9U8WY5HoY",
                         imageUrl: "https://i.ytimg.com/vi/om9U8WY5HoY/mqdefault.jpg"
@@ -72,7 +72,7 @@ const workoutData = {
                         name: "Extensión Tríceps Trasnuca con Mancuernas/Kettlebell",
                         subOrder: 2,
                         sets: 3,
-                        reps: "10",
+                        reps: "12",
                         rest: "60s",
                         videoUrl: "https://youtu.be/1MgU2PO4_rI",
                         imageUrl: "https://i.ytimg.com/vi/1MgU2PO4_rI/mqdefault.jpg"
@@ -90,7 +90,7 @@ const workoutData = {
             {
                 order: 1,
                 name: "Dominadas con Peso Corporal",
-                sets: 3,
+                sets: 4,
                 reps: "8",
                 rest: "120s",
                 notes: "Lastra con peso si puedes",
@@ -145,7 +145,7 @@ const workoutData = {
                         name: "Curl Scott con Barra Z",
                         subOrder: 1,
                         sets: 3,
-                        reps: "10",
+                        reps: "12",
                         isSupersetStart: true,
                         videoUrl: "",
                         imageUrl: ""
@@ -154,7 +154,7 @@ const workoutData = {
                         name: "Elevaciones Laterales con Mancuernas",
                         subOrder: 2,
                         sets: 3,
-                        reps: "10",
+                        reps: "12",
                         rest: "60s",
                         videoUrl: "https://youtu.be/rhmW_fhB4cs",
                         imageUrl: "https://i.ytimg.com/vi/rhmW_fhB4cs/mqdefault.jpg"
@@ -172,7 +172,7 @@ const workoutData = {
             {
                 order: 1,
                 name: "Sentadilla Anterior en Máquina Jaca",
-                sets: 3,
+                sets: 4,
                 reps: "8",
                 rest: "120s",
                 notes: "Lastra con peso si puedes",
@@ -228,7 +228,7 @@ const workoutData = {
                         name: "Curl Femoral Tumbado en Máquina",
                         subOrder: 1,
                         sets: 3,
-                        reps: "10",
+                        reps: "12",
                         isSupersetStart: true,
                         videoUrl: "https://www.youtube.com/shorts/-VfGwgG23OM",
                         imageUrl: "https://i.ytimg.com/vi/-VfGwgG23OM/mqdefault.jpg"
@@ -237,7 +237,7 @@ const workoutData = {
                         name: "Sentadilla Sumo con Mancuerna/Kettlebell",
                         subOrder: 2,
                         sets: 3,
-                        reps: "10",
+                        reps: "12",
                         rest: "60s",
                         videoUrl: "https://youtu.be/ifBHyfgLe8k",
                         imageUrl: "https://i.ytimg.com/vi/ifBHyfgLe8k/mqdefault.jpg"
