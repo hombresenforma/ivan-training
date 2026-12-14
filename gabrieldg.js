@@ -1,12 +1,10 @@
 // Titulo: P25_4D_EmpujePiernaTraccionFullBody_CARGAS_2
-// Notas: Progresión de P25 V1 en gimnasio completo. Cuatro sesiones base y quinta opcional. Primer básico 5×6 y segundo ejercicio en pirámide ascendente 10, 8, 6, 6. Superseries de accesorios en empuje y tracción. Se mantienen dropset de laterales, rest-pause de femoral tumbado y día opcional.
-// Progresión: en las series rectas, aumenta la carga en el siguiente entrenamiento cuando completes todas las series con técnica estable y RIR 1–2. En la pirámide sube la carga hasta la tercera serie y repite el peso en la cuarta si conservas ese margen.
-// Opcional: hombros, brazos y abdomen si estás recuperado. Prioriza las cuatro sesiones base.
-
-// Adaptación Gabriel Dongil, 27/11/2026: progresión de torso V2; día de pierna y rumano de Fullbody conservan el volumen V1 por rodilla y fútbol. Quinto día opcional.
+// Notas: Variante de P25 V2: 4 sesiones base y quinta opcional. PUSH de pecho/hombro/bíceps; PULL de espalda/tríceps. Primer básico de torso 5×6 y segundo en pirámide 10–8–6–6 conservados. Superserie barra Z 3×10 + martillo 3×12 con DROPSET final; superserie face pull 3×15 + tríceps cuerda 3×12 con DROPSET final, seguida de francés con mancuernas 3×12. Fullbody añade curl inclinado + tríceps trasnuca unilateral 3×12 para frecuencia 2 directa de brazos sin depender del día opcional. Plancha lateral pasa del Fullbody al día de pierna. Se conserva el dropset de laterales y el rest-pause femoral existentes. Pierna y rumano mantienen el volumen adaptado por rodilla/fútbol. Opcional solo hombros y abdomen.
+// Progresión: básicos con técnica estable y RIR 1–2; subir el mínimo incremento solo al completar el objetivo. Dropset: una sola bajada del 20% hasta fallo técnico, solo donde está marcado. Separar Pull y Fullbody con recuperación suficiente; no añadir más técnicas a pierna.
+// Adaptación Gabriel Dongil 14/12/2026; pendiente de nombre de variante para DATABASE.
 const workoutData = {
   "dia1": {
-    "name": "Empuje · carga",
+    "name": "PUSH — pecho, hombro y bíceps",
     "exercises": [
       {
         "order": 1,
@@ -82,14 +80,38 @@ const workoutData = {
         "order": 5
       },
       {
-        "order": 6,
-        "name": "Extensión de Tríceps en Polea con Barra",
-        "sets": 3,
-        "reps": "12",
-        "rest": "75s",
-        "notes": "Sujeta la barra de la polea alta en pronación. Extiende los codos llevando la barra hacia abajo, manteniendo los brazos junto al torso y sin balancearte. Controla la vuelta. Mantén los codos fijos.",
-        "videoUrl": "https://www.youtube.com/watch?v=mcae9hNQn50",
-        "imageUrl": "https://i.ytimg.com/vi/mcae9hNQn50/mqdefault.jpg"
+        "name": "Bíceps — barra Z + martillo",
+        "isSuperset": true,
+        "items": [
+          {
+            "name": "Curl con Barra Z",
+            "sets": 3,
+            "reps": "10",
+            "videoUrl": "https://youtu.be/4gYLTjNaTmw",
+            "imageUrl": "https://i.ytimg.com/vi/4gYLTjNaTmw/mqdefault.jpg",
+            "notes": "",
+            "subOrder": 1,
+            "isSupersetStart": true
+          },
+          {
+            "name": "Curl Martillo con Mancuernas",
+            "sets": 3,
+            "reps": "12",
+            "videoUrl": "https://youtu.be/fcFsPoJY9lg",
+            "imageUrl": "https://i.ytimg.com/vi/fcFsPoJY9lg/mqdefault.jpg",
+            "notes": " Última serie: reduce la carga un 20% y haz una sola continuación hasta el fallo técnico, sin balanceo. No añadas otra bajada.",
+            "setTechniques": {
+              "3": "DROPSET"
+            },
+            "subOrder": 2,
+            "rest": "90s"
+          }
+        ],
+        "rest": "90s",
+        "notes": "Completa ambos ejercicios seguidos; descansa 90s al terminar cada vuelta. Mantén técnica y recorrido.",
+        "videoUrl": "https://youtu.be/4gYLTjNaTmw",
+        "imageUrl": "https://i.ytimg.com/vi/4gYLTjNaTmw/mqdefault.jpg",
+        "order": 6
       }
     ]
   },
@@ -155,11 +177,21 @@ const workoutData = {
         "notes": "Progresión de carga solo si mantienes el control.",
         "videoUrl": "https://www.youtube.com/shorts/GHLO76YCyHE",
         "imageUrl": "https://i.ytimg.com/vi/GHLO76YCyHE/mqdefault.jpg"
+      },
+      {
+        "order": 7,
+        "name": "Plancha - Lateral",
+        "sets": 3,
+        "reps": "30s",
+        "rest": "60s",
+        "notes": "Completa ambos lados antes de descansar.",
+        "videoUrl": "https://youtu.be/IBlAMf7LYvI",
+        "imageUrl": "https://i.ytimg.com/vi/IBlAMf7LYvI/mqdefault.jpg"
       }
     ]
   },
   "dia3": {
-    "name": "Tracción · carga",
+    "name": "PULL — espalda y tríceps",
     "exercises": [
       {
         "order": 1,
@@ -202,7 +234,7 @@ const workoutData = {
         "imageUrl": "https://i.ytimg.com/vi/kjbRoWIl7eI/mqdefault.jpg"
       },
       {
-        "name": "Face Pull al Cuello en Polea Alta",
+        "name": "Espalda alta + tríceps en polea",
         "isSuperset": true,
         "items": [
           {
@@ -216,30 +248,34 @@ const workoutData = {
             "isSupersetStart": true
           },
           {
-            "name": "Curl Martillo con Cuerda en Polea Baja",
+            "name": "Extensión de Tríceps en Polea con Cuerda",
             "sets": 3,
-            "reps": "10",
-            "notes": "Acaba con una repetición limpia en recámara.",
-            "videoUrl": "https://www.youtube.com/shorts/fSTgTQr1WCk",
-            "imageUrl": "https://i.ytimg.com/vi/fSTgTQr1WCk/mqdefault.jpg",
+            "reps": "12",
+            "videoUrl": "https://youtube.com/shorts/Eqi6CSuPbUQ",
+            "imageUrl": "https://i.ytimg.com/vi/Eqi6CSuPbUQ/mqdefault.jpg",
+            "notes": " Última serie: reduce la carga un 20% y haz una sola continuación hasta el fallo técnico, sin balanceo. No añadas otra bajada.",
+            "setTechniques": {
+              "3": "DROPSET"
+            },
             "subOrder": 2,
             "rest": "90s"
           }
         ],
+        "rest": "90s",
+        "notes": "Completa ambos ejercicios seguidos; descansa 90s al terminar cada vuelta. Mantén técnica y recorrido.",
         "videoUrl": "https://www.youtube.com/shorts/TaTjLum-_qI",
         "imageUrl": "https://i.ytimg.com/vi/TaTjLum-_qI/mqdefault.jpg",
-        "notes": "Haz los dos ejercicios seguidos. Descansa 90 segundos al terminar la vuelta.",
         "order": 5
       },
       {
-        "order": 6,
-        "name": "Curl Bayesian Unilateral en Polea Baja",
+        "name": "Press Francés con Mancuernas en Banco Inclinado",
         "sets": 3,
         "reps": "12",
         "rest": "75s",
-        "notes": "Completa ambos lados sin adelantar el hombro.",
-        "videoUrl": "https://www.youtube.com/shorts/dCI2pPQmq_k",
-        "imageUrl": "https://i.ytimg.com/vi/dCI2pPQmq_k/mqdefault.jpg"
+        "videoUrl": "https://youtu.be/L__Q6Jl9Ics",
+        "imageUrl": "https://i.ytimg.com/vi/L__Q6Jl9Ics/mqdefault.jpg",
+        "notes": "",
+        "order": 6
       }
     ]
   },
@@ -310,19 +346,40 @@ const workoutData = {
         }
       },
       {
-        "order": 7,
-        "name": "Plancha - Lateral",
-        "sets": 3,
-        "reps": "30s",
-        "rest": "60s",
-        "notes": "Completa ambos lados antes de descansar.",
-        "videoUrl": "https://youtu.be/IBlAMf7LYvI",
-        "imageUrl": "https://i.ytimg.com/vi/IBlAMf7LYvI/mqdefault.jpg"
+        "name": "Brazos — segundo estímulo directo",
+        "isSuperset": true,
+        "items": [
+          {
+            "name": "Curl con Mancuernas Sentado en Banco Inclinado",
+            "sets": 3,
+            "reps": "12",
+            "videoUrl": "https://youtu.be/S32a3nYiWko",
+            "imageUrl": "https://i.ytimg.com/vi/S32a3nYiWko/mqdefault.jpg",
+            "notes": "",
+            "subOrder": 1,
+            "isSupersetStart": true
+          },
+          {
+            "name": "Extensión Tríceps Trasnuca Unilateral con Mancuerna",
+            "sets": 3,
+            "reps": "12",
+            "videoUrl": "https://youtu.be/jGTquNttoRU",
+            "imageUrl": "https://i.ytimg.com/vi/jGTquNttoRU/mqdefault.jpg",
+            "notes": "",
+            "subOrder": 2,
+            "rest": "75s"
+          }
+        ],
+        "rest": "75s",
+        "notes": "Completa ambos ejercicios seguidos; descansa 75s al terminar cada vuelta. Mantén técnica y recorrido.",
+        "videoUrl": "https://youtu.be/S32a3nYiWko",
+        "imageUrl": "https://i.ytimg.com/vi/S32a3nYiWko/mqdefault.jpg",
+        "order": 7
       }
     ]
   },
   "dia5": {
-    "name": "Opcional · hombros, brazos y abdomen",
+    "name": "Opcional — hombros y abdomen",
     "exercises": [
       {
         "order": 1,
@@ -330,7 +387,7 @@ const workoutData = {
         "sets": 2,
         "reps": "10",
         "rest": "30s",
-        "notes": "Estabilizando el tronco con mucho control motor. Este día es opcional. Hazlo si estás recuperado y mantén RIR 2–3 en los accesorios.",
+        "notes": "Estabilizando el tronco con mucho control motor. Este día es opcional. Hazlo si estás recuperado y mantén RIR 2–3 en los accesorios. Los brazos ya reciben frecuencia 2 directa en las cuatro sesiones base. Este día no añade más series directas de bíceps ni tríceps.",
         "videoUrl": "https://youtu.be/qFt3RmTDmXI",
         "imageUrl": "https://i.ytimg.com/vi/qFt3RmTDmXI/mqdefault.jpg"
       },
@@ -356,26 +413,6 @@ const workoutData = {
       },
       {
         "order": 4,
-        "name": "Curl Araña con Barra Z",
-        "sets": 3,
-        "reps": "12",
-        "rest": "75s",
-        "notes": "Mantén el apoyo y evita el balanceo.",
-        "videoUrl": "https://www.youtube.com/shorts/ZGa2E8bi9Eg",
-        "imageUrl": "https://i.ytimg.com/vi/ZGa2E8bi9Eg/mqdefault.jpg"
-      },
-      {
-        "order": 5,
-        "name": "Press Francés con Barra Z en Banco Inclinado",
-        "sets": 3,
-        "reps": "12",
-        "rest": "75s",
-        "notes": "Controla el descenso y usa una carga cómoda.",
-        "videoUrl": "https://youtu.be/hFk6xzt1DWM",
-        "imageUrl": "https://i.ytimg.com/vi/hFk6xzt1DWM/mqdefault.jpg"
-      },
-      {
-        "order": 6,
         "name": "Press Pallof Excéntrico Unilat en Polea",
         "sets": 3,
         "reps": "10",
@@ -385,7 +422,7 @@ const workoutData = {
         "imageUrl": "https://i.ytimg.com/vi/r89c9qr-CB0/mqdefault.jpg"
       },
       {
-        "order": 7,
+        "order": 5,
         "name": "Crunch Tuck Up Completo",
         "sets": 3,
         "reps": "12",
@@ -397,3 +434,4 @@ const workoutData = {
     ]
   }
 };
+const exerciseAlternatives = {};
