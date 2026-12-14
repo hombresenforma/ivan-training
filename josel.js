@@ -1,9 +1,6 @@
 // Titulo: P16_4D_TORPIER_FUERZATOP_2
-// Notas: - Ejercicios básicos 1 y 2: CAMBIAMOS VARIANTE.
-// - Torso Push y Pull: Cambiamos ejercicios penúltimo circuito (Variante). 
-// - Bloque final: AÑADIMOS 1 SERIE MÁS.
-
-// Adaptación José Luis 27/11/2026: cuatro días con peso libre; press mancuerna, Seal, sumo, remo inclinado, pájaros, hip thrust y rumano. Sin TRX, poleas ni máquinas de fuerza. Movilidad sin bandas. Se mantienen series y descansos; rangos al extremo superior.
+// Notas: Base P16 V2: variantes de básicos 1 y 2, cambios en penúltimo circuito de torso y una serie más en bloque final.
+// Adaptación José Luis 14/12/2026: 4 días con peso libre. Primer básico de cada día 4x8, segundo 4x10; descansos conservados. Refresh de 4 accesorios. Reentrada con RIR 3 cuando esté recuperado, sin fallo.
 const workoutData = {
   "dia1": {
     "name": "Torso Completo (PUSH)",
@@ -23,25 +20,25 @@ const workoutData = {
         "order": 2,
         "name": "Press Banca con Mancuernas",
         "sets": 4,
-        "reps": "6, 6, 12, 12",
+        "reps": "8",
         "rest": "120s",
-        "notes": "",
+        "notes": "Reentrada: primeras sesiones con 3 repeticiones en recámara. Retomar cuando esté recuperado. Sin técnicas al fallo.",
         "videoUrl": "https://youtu.be/hXCJC2Apcdg",
         "imageUrl": "https://i.ytimg.com/vi/hXCJC2Apcdg/mqdefault.jpg"
       },
       {
         "order": 3,
         "name": "Remo Seal con Mancuernas",
-        "sets": 3,
-        "reps": "6, 6, 12",
+        "sets": 4,
+        "reps": "10",
         "rest": "90s",
-        "notes": "Trata de despegar el pecho al final del movimiento",
+        "notes": "Trata de despegar el pecho al final del movimiento Reentrada: primeras sesiones con 3 repeticiones en recámara. Retomar cuando esté recuperado. Sin técnicas al fallo.",
         "videoUrl": "https://www.youtube.com/shorts/6tLfn99dO8o",
         "imageUrl": "https://i.ytimg.com/vi/6tLfn99dO8o/mqdefault.jpg"
       },
       {
         "order": 4,
-        "name": "Press Militar Unilat de Pie con Mancuerna/KTB",
+        "name": "Press Militar Unilat de Pie con Mancuerna/KTB + Flexiones Tempo 1:1",
         "isSuperset": true,
         "items": [
           {
@@ -69,7 +66,7 @@ const workoutData = {
       },
       {
         "order": 5,
-        "name": "Dominadas Australianas con Pies en Banco",
+        "name": "Dominadas Australianas con Pies en Banco + Curl de Bíceps Apoyado en Banco con Mancuernas",
         "isSuperset": true,
         "items": [
           {
@@ -98,17 +95,18 @@ const workoutData = {
       },
       {
         "order": 6,
-        "name": "Fondos de Tríceps con Pies Elevados",
+        "name": "Press Cerrado en Banco Inclinado con Mancuernas + Extensión Tríceps Trasnuca Unilateral con Mancuerna",
         "isSuperset": true,
         "items": [
           {
-            "name": "Fondos de Tríceps con Pies Elevados",
+            "name": "Press Cerrado en Banco Inclinado con Mancuernas",
             "subOrder": 1,
             "sets": 3,
             "reps": "12",
             "isSupersetStart": true,
-            "videoUrl": "https://youtube.com/shorts/FBttBh-aiVs",
-            "imageUrl": "https://i.ytimg.com/vi/FBttBh-aiVs/mqdefault.jpg"
+            "videoUrl": "https://youtu.be/tdh7LSxUj1s",
+            "imageUrl": "https://i.ytimg.com/vi/tdh7LSxUj1s/mqdefault.jpg",
+            "notes": ""
           },
           {
             "name": "Extensión Tríceps Trasnuca Unilateral con Mancuerna",
@@ -121,8 +119,8 @@ const workoutData = {
           }
         ],
         "notes": "",
-        "videoUrl": "https://youtube.com/shorts/FBttBh-aiVs",
-        "imageUrl": "https://i.ytimg.com/vi/FBttBh-aiVs/mqdefault.jpg"
+        "videoUrl": "https://youtu.be/tdh7LSxUj1s",
+        "imageUrl": "https://i.ytimg.com/vi/tdh7LSxUj1s/mqdefault.jpg"
       }
     ]
   },
@@ -144,19 +142,19 @@ const workoutData = {
         "order": 2,
         "name": "Sentadilla Frontal con Mancuernas/Kettlebells",
         "sets": 4,
-        "reps": "6, 6, 12, 12",
+        "reps": "8",
         "rest": "120s",
-        "notes": "",
+        "notes": "Reentrada: primeras sesiones con 3 repeticiones en recámara. Retomar cuando esté recuperado. Sin técnicas al fallo.",
         "videoUrl": "https://youtu.be/lfb6neUpfP8",
         "imageUrl": "https://i.ytimg.com/vi/lfb6neUpfP8/mqdefault.jpg"
       },
       {
         "order": 3,
         "name": "Split Unilateral con Mancuernas/KTB",
-        "sets": 3,
-        "reps": "6, 12, 12",
+        "sets": 4,
+        "reps": "10",
         "rest": "120s",
-        "notes": "Baja lo que te permita tu movilidad de cadera (Espalda completamente recta).",
+        "notes": "Baja lo que te permita tu movilidad de cadera (Espalda completamente recta). Reentrada: primeras sesiones con 3 repeticiones en recámara. Retomar cuando esté recuperado. Sin técnicas al fallo.",
         "videoUrl": "https://www.youtube.com/shorts/o8-Oc19pGn8",
         "imageUrl": "https://i.ytimg.com/vi/o8-Oc19pGn8/mqdefault.jpg"
       },
@@ -172,13 +170,23 @@ const workoutData = {
       },
       {
         "order": 5,
-        "name": "Sentadilla Sumo con Mancuerna/Kettlebell",
+        "name": "Sentadilla Goblet con Mancuerna/KTB y Pies Elevados",
         "sets": 3,
         "reps": "10",
         "rest": "60s",
         "notes": "",
-        "videoUrl": "https://youtu.be/ifBHyfgLe8k",
-        "imageUrl": "https://i.ytimg.com/vi/ifBHyfgLe8k/mqdefault.jpg"
+        "videoUrl": "https://youtu.be/E2n7V0o8B5A",
+        "imageUrl": "https://i.ytimg.com/vi/E2n7V0o8B5A/mqdefault.jpg"
+      },
+      {
+        "order": 6,
+        "name": "Dead Bug",
+        "sets": 3,
+        "reps": "12",
+        "rest": "60s",
+        "videoUrl": "https://youtu.be/0CteMtiMChQ",
+        "imageUrl": "https://i.ytimg.com/vi/0CteMtiMChQ/mqdefault.jpg",
+        "notes": ""
       }
     ]
   },
@@ -200,25 +208,25 @@ const workoutData = {
         "order": 2,
         "name": "Remo Inclinado con Mancuernas/KTB (ExPLICADO)",
         "sets": 4,
-        "reps": "6, 6, 12, 12",
+        "reps": "8",
         "rest": "120s",
-        "notes": "",
+        "notes": "Reentrada: primeras sesiones con 3 repeticiones en recámara. Retomar cuando esté recuperado. Sin técnicas al fallo.",
         "videoUrl": "https://www.youtube.com/shorts/NMlvYALcyBc",
         "imageUrl": "https://i.ytimg.com/vi/NMlvYALcyBc/mqdefault.jpg"
       },
       {
         "order": 3,
         "name": "Press Militar con Barra de Pie",
-        "sets": 3,
-        "reps": "6, 12, 12",
+        "sets": 4,
+        "reps": "10",
         "rest": "120s",
-        "notes": "",
+        "notes": "Reentrada: primeras sesiones con 3 repeticiones en recámara. Retomar cuando esté recuperado. Sin técnicas al fallo.",
         "videoUrl": "https://www.youtube.com/watch?v=idnuMZx6mS0",
         "imageUrl": "https://i.ytimg.com/vi/idnuMZx6mS0/mqdefault.jpg"
       },
       {
         "order": 4,
-        "name": "Remo Contralat Unilat con Mancuerna",
+        "name": "Remo Contralat Unilat con Mancuerna + Pájaros con Mancuernas",
         "isSuperset": true,
         "items": [
           {
@@ -247,7 +255,7 @@ const workoutData = {
       },
       {
         "order": 5,
-        "name": "Press Inclinado con Mancuernas",
+        "name": "Press Inclinado con Mancuernas + Press Francés con Mancuernas en Banco Inclinado",
         "isSuperset": true,
         "items": [
           {
@@ -275,17 +283,18 @@ const workoutData = {
       },
       {
         "order": 6,
-        "name": "Curl Martillo con Mancuernas",
+        "name": "Curl Martillo Alterno Sentado con Mancuernas + Elevaciones Laterales con Mancuernas",
         "isSuperset": true,
         "items": [
           {
-            "name": "Curl Martillo con Mancuernas",
+            "name": "Curl Martillo Alterno Sentado con Mancuernas",
             "subOrder": 1,
             "sets": 3,
             "reps": "12",
             "isSupersetStart": true,
-            "videoUrl": "https://youtu.be/fcFsPoJY9lg",
-            "imageUrl": "https://i.ytimg.com/vi/fcFsPoJY9lg/mqdefault.jpg"
+            "videoUrl": "https://www.youtube.com/shorts/1cRT5C0klJc",
+            "imageUrl": "https://i.ytimg.com/vi/1cRT5C0klJc/mqdefault.jpg",
+            "notes": ""
           },
           {
             "name": "Elevaciones Laterales con Mancuernas",
@@ -298,8 +307,8 @@ const workoutData = {
           }
         ],
         "notes": "",
-        "videoUrl": "https://youtu.be/fcFsPoJY9lg",
-        "imageUrl": "https://i.ytimg.com/vi/fcFsPoJY9lg/mqdefault.jpg"
+        "videoUrl": "https://www.youtube.com/shorts/1cRT5C0klJc",
+        "imageUrl": "https://i.ytimg.com/vi/1cRT5C0klJc/mqdefault.jpg"
       }
     ]
   },
@@ -321,32 +330,43 @@ const workoutData = {
         "order": 2,
         "name": "Sentadilla Búlgara con Mancuerna o KTB",
         "sets": 4,
-        "reps": "6, 6, 12, 12",
+        "reps": "8",
         "rest": "120s",
-        "notes": "",
+        "notes": "Reentrada: primeras sesiones con 3 repeticiones en recámara. Retomar cuando esté recuperado. Sin técnicas al fallo.",
         "videoUrl": "https://youtu.be/kA6bHiDdTO4",
         "imageUrl": "https://i.ytimg.com/vi/kA6bHiDdTO4/mqdefault.jpg"
       },
       {
         "order": 3,
         "name": "Hip Thrust con Barra (ExPLICADO)",
-        "sets": 3,
-        "reps": "6, 12, 12",
+        "sets": 4,
+        "reps": "10",
         "rest": "120s",
-        "notes": "",
+        "notes": "Reentrada: primeras sesiones con 3 repeticiones en recámara. Retomar cuando esté recuperado. Sin técnicas al fallo.",
         "videoUrl": "https://www.youtube.com/shorts/eIZUNV9Xj7Y",
         "imageUrl": "https://i.ytimg.com/vi/eIZUNV9Xj7Y/mqdefault.jpg"
       },
       {
         "order": 4,
-        "name": "Peso Muerto Rumano con Mancuernas/KTB",
+        "name": "Peso Muerto Rumano con Barra",
         "sets": 3,
         "reps": "16",
         "rest": "90s",
-        "notes": "Espalda recta en todo momento",
-        "videoUrl": "https://www.youtube.com/shorts/SMll4DOYvEs",
-        "imageUrl": "https://i.ytimg.com/vi/SMll4DOYvEs/mqdefault.jpg"
+        "notes": "Baja lo que te permita tu movilidad de cadera (Espalda completamente recta).",
+        "videoUrl": "https://youtu.be/R7FKam5GyNw",
+        "imageUrl": "https://i.ytimg.com/vi/R7FKam5GyNw/mqdefault.jpg"
+      },
+      {
+        "order": 5,
+        "name": "Plancha - Lateral",
+        "sets": 3,
+        "reps": "30s",
+        "rest": "60s",
+        "videoUrl": "https://youtu.be/IBlAMf7LYvI",
+        "imageUrl": "https://i.ytimg.com/vi/IBlAMf7LYvI/mqdefault.jpg",
+        "notes": ""
       }
     ]
   }
 };
+const exerciseAlternatives = {};
