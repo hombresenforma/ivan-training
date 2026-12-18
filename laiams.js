@@ -1,74 +1,8 @@
 // Titulo: P23_4D_PostAntTorPier_VOLUMEN_1_FEM
-// Notas: Base de Silvia: P23_4D_PostAntTorPier_VOLUMEN_1_FEM (su archivo contiene 3 sesiones reales y no incluye descripción general). Adaptación autorizada para Laia: renovación completa de ejercicios de trabajo, 4 días con 3 estímulos de pierna y 1 torso de mantenimiento, sin pectoral. Incluye hack posterior, step-up y rumano unilateral en landmine. Distribuir por ejemplo lunes pierna A, martes torso, jueves pierna B, sábado pierna C; no encadenar sesiones de pierna. Primeras dos sesiones con 2 repeticiones en recámara; después 1-2, evitando el fallo en básicos. Progresión: al completar objetivos y técnica en todas las series, subir el siguiente incremento de carga disponible. 45-60 minutos incluyendo aproximaciones, descansos y cambios de material. No añadir sesiones fuera de estas cuatro.
+// Notas: Adaptación Laia de P23: exactamente TRES sesiones, en orden Torso mantenimiento / Pierna foco cuádriceps / Pierna foco glúteo. Se concentra todo el volumen de fuerza de los tres días de pierna previos en dos, conservando las 28 series semanales de pierna y todas las series de torso y abdomen. Unipodal con mancuerna/KTB sustituye al rumano unilateral en landmine con vídeo externo ya existente autorizado expresamente por Iván. Box Glute Step Up sustituye al step-up genérico y pasa al día de glúteo. No queda cuarto día. Distribución orientativa: lunes torso, miércoles cuádriceps, sábado glúteo. Dejar 1-2 repeticiones en recámara en básicos y aumentar carga solo cuando se completen los objetivos con buena técnica. Duración estimada por series, descansos, aproximaciones y cambios de material: torso 45-55 min, cuádriceps 60-70 min y glúteo 55-65 min.
 
 const workoutData = {
   "dia1": {
-    "name": "Pierna A · Cuádriceps y glúteo",
-    "exercises": [
-      {
-        "name": "Movilidad - Rodilla y Tobillo",
-        "sets": 2,
-        "reps": "8",
-        "rest": "30s",
-        "notes": "Buscar ROM.",
-        "videoUrl": "https://youtu.be/wdOGeCaNKS8",
-        "imageUrl": "https://i.ytimg.com/vi/wdOGeCaNKS8/mqdefault.jpg",
-        "isWarmup": true,
-        "order": 1
-      },
-      {
-        "name": "Sentadilla Posterior en Máquina Jaca",
-        "sets": 4,
-        "reps": "8",
-        "rest": "150s",
-        "notes": "Haz 2 aproximaciones progresivas antes. Termina con 2 repeticiones en recámara; aumenta carga solo al completar las cuatro series con técnica estable.",
-        "videoUrl": "https://youtube.com/shorts/KII1KHKgr8o",
-        "imageUrl": "https://i.ytimg.com/vi/KII1KHKgr8o/mqdefault.jpg",
-        "order": 2
-      },
-      {
-        "name": "Step Up Unilat al Cajón/Step con Mancuerna/KTB",
-        "sets": 3,
-        "reps": "10",
-        "rest": "90s",
-        "notes": "Puedes hacerlo sobre un escalón o algo similar Completa cada pierna y después descansa. Escalón que permita subir sin impulsarte con la pierna de atrás.",
-        "videoUrl": "https://youtu.be/cabSAbO0YLY",
-        "imageUrl": "https://i.ytimg.com/vi/cabSAbO0YLY/mqdefault.jpg",
-        "order": 3
-      },
-      {
-        "name": "Sentadilla Goblet con Mancuerna/KTB y Pies Elevados",
-        "sets": 2,
-        "reps": "12",
-        "rest": "90s",
-        "notes": "",
-        "videoUrl": "https://youtu.be/E2n7V0o8B5A",
-        "imageUrl": "https://i.ytimg.com/vi/E2n7V0o8B5A/mqdefault.jpg",
-        "order": 4
-      },
-      {
-        "name": "Crunch en Polea Alta",
-        "sets": 3,
-        "reps": "12",
-        "rest": "60s",
-        "notes": "",
-        "videoUrl": "https://youtube.com/shorts/H9QSO6XBRkA",
-        "imageUrl": "https://i.ytimg.com/vi/H9QSO6XBRkA/mqdefault.jpg",
-        "order": 5
-      },
-      {
-        "name": "Press Pallof Excéntrico Unilat en Polea",
-        "sets": 3,
-        "reps": "12",
-        "rest": "60s",
-        "notes": "",
-        "videoUrl": "https://youtube.com/shorts/r89c9qr-CB0",
-        "imageUrl": "https://i.ytimg.com/vi/r89c9qr-CB0/mqdefault.jpg",
-        "order": 6
-      }
-    ]
-  },
-  "dia2": {
     "name": "Torso · Mantenimiento y abdomen",
     "exercises": [
       {
@@ -151,11 +85,107 @@ const workoutData = {
         "videoUrl": "https://youtu.be/0CteMtiMChQ",
         "imageUrl": "https://i.ytimg.com/vi/0CteMtiMChQ/mqdefault.jpg",
         "order": 8
+      },
+      {
+        "name": "Plancha Lateral Dinámica sobre Antebrazo",
+        "sets": 3,
+        "reps": "10",
+        "rest": "45s",
+        "notes": "",
+        "videoUrl": "https://www.youtube.com/watch?v=fhCo3uoboAU",
+        "imageUrl": "https://i.ytimg.com/vi/fhCo3uoboAU/mqdefault.jpg",
+        "order": 9
+      }
+    ]
+  },
+  "dia2": {
+    "name": "Pierna · Foco cuádriceps",
+    "exercises": [
+      {
+        "name": "Movilidad - Rodilla y Tobillo",
+        "sets": 2,
+        "reps": "8",
+        "rest": "30s",
+        "notes": "Buscar ROM.",
+        "videoUrl": "https://youtu.be/wdOGeCaNKS8",
+        "imageUrl": "https://i.ytimg.com/vi/wdOGeCaNKS8/mqdefault.jpg",
+        "isWarmup": true,
+        "order": 1
+      },
+      {
+        "name": "Sentadilla Posterior en Máquina Jaca",
+        "sets": 4,
+        "reps": "8",
+        "rest": "150s",
+        "notes": "Haz 2 aproximaciones progresivas antes. Termina con 2 repeticiones en recámara; aumenta carga solo al completar las cuatro series con técnica estable.",
+        "videoUrl": "https://youtube.com/shorts/KII1KHKgr8o",
+        "imageUrl": "https://i.ytimg.com/vi/KII1KHKgr8o/mqdefault.jpg",
+        "order": 2
+      },
+      {
+        "name": "Sentadilla Goblet con Mancuerna/KTB y Pies Elevados",
+        "sets": 2,
+        "reps": "12",
+        "rest": "90s",
+        "notes": "",
+        "videoUrl": "https://youtu.be/E2n7V0o8B5A",
+        "imageUrl": "https://i.ytimg.com/vi/E2n7V0o8B5A/mqdefault.jpg",
+        "order": 3
+      },
+      {
+        "name": "Zancada Lateral Unilateral con Barra",
+        "sets": 3,
+        "reps": "10",
+        "rest": "90s",
+        "notes": "Completa ambos lados con carga que permita controlar la pelvis.",
+        "videoUrl": "https://youtu.be/xGsr_RInxoQ",
+        "imageUrl": "https://i.ytimg.com/vi/xGsr_RInxoQ/mqdefault.jpg",
+        "order": 4
+      },
+      {
+        "name": "Peso Muerto Sumo con Barra",
+        "sets": 3,
+        "reps": "8",
+        "rest": "150s",
+        "notes": "Carga progresiva con 2 repeticiones en recámara; no buscar repeticiones máximas.",
+        "videoUrl": "https://youtu.be/Fw2IpVd8m-Q",
+        "imageUrl": "https://i.ytimg.com/vi/Fw2IpVd8m-Q/mqdefault.jpg",
+        "order": 5
+      },
+      {
+        "name": "Curl Femoral Tumbado en Máquina",
+        "sets": 3,
+        "reps": "12",
+        "rest": "90s",
+        "notes": "",
+        "videoUrl": "https://www.youtube.com/shorts/-VfGwgG23OM",
+        "imageUrl": "https://i.ytimg.com/vi/-VfGwgG23OM/mqdefault.jpg",
+        "order": 6
+      },
+      {
+        "name": "Crunch en Polea Alta",
+        "sets": 3,
+        "reps": "12",
+        "rest": "60s",
+        "notes": "",
+        "videoUrl": "https://youtube.com/shorts/H9QSO6XBRkA",
+        "imageUrl": "https://i.ytimg.com/vi/H9QSO6XBRkA/mqdefault.jpg",
+        "order": 7
+      },
+      {
+        "name": "Press Pallof Excéntrico Unilat en Polea",
+        "sets": 3,
+        "reps": "12",
+        "rest": "60s",
+        "notes": "",
+        "videoUrl": "https://youtube.com/shorts/r89c9qr-CB0",
+        "imageUrl": "https://i.ytimg.com/vi/r89c9qr-CB0/mqdefault.jpg",
+        "order": 8
       }
     ]
   },
   "dia3": {
-    "name": "Pierna B · Posterior y glúteo",
+    "name": "Pierna · Foco glúteo",
     "exercises": [
       {
         "name": "Movilidad - Activación de Cadera",
@@ -179,70 +209,24 @@ const workoutData = {
         "order": 2
       },
       {
-        "name": "Peso Muerto Rumano Unilateral en Landmine",
+        "name": "Peso Muerto Unipodal con Mancuerna/KTB",
         "sets": 3,
         "reps": "10",
         "rest": "120s",
-        "notes": "Completa cada pierna antes de descansar. Mantén pelvis estable y recorrido controlado; prima estabilidad sobre carga. Usar anclaje landmine estable.",
-        "videoUrl": "https://youtu.be/qrUts4P62R4",
-        "imageUrl": "https://i.ytimg.com/vi/qrUts4P62R4/mqdefault.jpg",
+        "notes": "Mantén una rodilla ligeramente flexionada y lleva la cadera atrás, con pelvis estable. Completa las repeticiones con cada pierna y después descansa. Vídeo externo de Central Athlete recuperado por petición expresa de Iván; sustituye al rumano unilateral en landmine.",
+        "videoUrl": "https://www.youtube.com/watch?v=1bAi304kd7s",
+        "imageUrl": "https://i.ytimg.com/vi/1bAi304kd7s/mqdefault.jpg",
         "order": 3
       },
       {
-        "name": "Curl Femoral Tumbado en Máquina",
-        "sets": 3,
-        "reps": "12",
-        "rest": "90s",
-        "notes": "",
-        "videoUrl": "https://www.youtube.com/shorts/-VfGwgG23OM",
-        "imageUrl": "https://i.ytimg.com/vi/-VfGwgG23OM/mqdefault.jpg",
-        "order": 4
-      },
-      {
-        "name": "Plancha - Lateral",
-        "sets": 3,
-        "reps": "30s",
-        "rest": "45s",
-        "notes": "Completa ambos lados antes de descansar.",
-        "videoUrl": "https://youtu.be/IBlAMf7LYvI",
-        "imageUrl": "https://i.ytimg.com/vi/IBlAMf7LYvI/mqdefault.jpg",
-        "order": 5
-      }
-    ]
-  },
-  "dia4": {
-    "name": "Pierna C · Glúteo y unilateral",
-    "exercises": [
-      {
-        "name": "Movilidad - Cintura Pélvica",
-        "sets": 2,
-        "reps": "8",
-        "rest": "30s",
-        "notes": "Buscar control motor.",
-        "videoUrl": "https://youtu.be/zoEdWDF5EiA",
-        "imageUrl": "https://i.ytimg.com/vi/zoEdWDF5EiA/mqdefault.jpg",
-        "isWarmup": true,
-        "order": 1
-      },
-      {
-        "name": "Peso Muerto Sumo con Barra",
-        "sets": 3,
-        "reps": "8",
-        "rest": "150s",
-        "notes": "Carga progresiva con 2 repeticiones en recámara; no buscar repeticiones máximas.",
-        "videoUrl": "https://youtu.be/Fw2IpVd8m-Q",
-        "imageUrl": "https://i.ytimg.com/vi/Fw2IpVd8m-Q/mqdefault.jpg",
-        "order": 2
-      },
-      {
-        "name": "Zancada Lateral Unilateral con Barra",
+        "name": "Box Glute Step Up Unilat con Mancuerna/KTB",
         "sets": 3,
         "reps": "10",
         "rest": "90s",
-        "notes": "Completa ambos lados con carga que permita controlar la pelvis.",
-        "videoUrl": "https://youtu.be/xGsr_RInxoQ",
-        "imageUrl": "https://i.ytimg.com/vi/xGsr_RInxoQ/mqdefault.jpg",
-        "order": 3
+        "notes": "Variante específica de glúteo. Mantén una ligera inclinación del tronco, sube empujando con la pierna apoyada y evita impulsarte con la pierna de atrás. Completa las repeticiones con cada pierna antes de descansar.",
+        "videoUrl": "https://youtube.com/shorts/h73RCZp007M",
+        "imageUrl": "https://i.ytimg.com/vi/h73RCZp007M/mqdefault.jpg",
+        "order": 4
       },
       {
         "name": "Patada de Glúteo en Polea",
@@ -252,7 +236,17 @@ const workoutData = {
         "notes": "Usa un disco o step para elevar el otro pie",
         "videoUrl": "https://www.youtube.com/watch?v=3KdH7vkEW6s",
         "imageUrl": "https://i.ytimg.com/vi/3KdH7vkEW6s/mqdefault.jpg",
-        "order": 4
+        "order": 5
+      },
+      {
+        "name": "Plancha - Lateral",
+        "sets": 3,
+        "reps": "30s",
+        "rest": "45s",
+        "notes": "Completa ambos lados antes de descansar.",
+        "videoUrl": "https://youtu.be/IBlAMf7LYvI",
+        "imageUrl": "https://i.ytimg.com/vi/IBlAMf7LYvI/mqdefault.jpg",
+        "order": 6
       },
       {
         "name": "Crunch Abdominal Piernas Extendidas",
@@ -262,17 +256,7 @@ const workoutData = {
         "notes": "",
         "videoUrl": "https://youtu.be/TYNp3OsGKL0",
         "imageUrl": "https://i.ytimg.com/vi/TYNp3OsGKL0/mqdefault.jpg",
-        "order": 5
-      },
-      {
-        "name": "Plancha Lateral Dinámica sobre Antebrazo",
-        "sets": 3,
-        "reps": "10",
-        "rest": "45s",
-        "notes": "",
-        "videoUrl": "https://www.youtube.com/watch?v=fhCo3uoboAU",
-        "imageUrl": "https://i.ytimg.com/vi/fhCo3uoboAU/mqdefault.jpg",
-        "order": 6
+        "order": 7
       }
     ]
   }
