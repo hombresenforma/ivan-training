@@ -1,146 +1,156 @@
-// Titulo: P3_3D_APFB_INOUT_2
-// Notas: Añadimos una cuarta serie y cambiamos las repeticiones de los principales indicados a 8, 8, 10, 12. Los circuitos IN-OUT pasan a cinco vueltas.
-// Adaptación Carles 04/12/2026: gimnasio completo; se conserva el volumen de V2. Se conserva la adaptación previa sin salto del día 1 (step-up lateral en lugar de sentadilla con salto en step). Los circuitos de los días 2 y 3 son los de V2, sin sustituir sus ejercicios. Conservados los dos extras opcionales de peso corporal. Ajusta la carga a tu ejecución real; no sigas aumentos estimados si aparecen pinchazos.
+// Titulo: P4_3D_APTOR_HIIT_1
+// Notas: Estructura con pocos ejercicios y un HIIT 1:2 al final.
+// Adaptación Carles 18/12/2026: se conservan los dos extras opcionales de peso corporal; sentadilla con salto sustituida por goblet 3x15, conservando el trabajo sin saltos previo. Objetivos de rango normalizados al número superior (10). Series y estructura V1 conservadas. En flexiones y dominadas, 100 es el marcador de la plantilla para máximas repeticiones, no exigir 100; seguir las notas y el registro real.
 
 const workoutData = {
   "dia1": {
-    "name": "Anterior IN-OUT",
+    "name": "Anterior HIIT",
     "exercises": [
       {
         "order": 1,
-        "name": "Press Banca Inclinado en Multipower",
-        "sets": 4,
-        "reps": "8, 8, 10, 12",
-        "rest": "90s",
-        "notes": "",
-        "videoUrl": "https://youtu.be/3GS7EjN7KSk",
-        "imageUrl": "https://i.ytimg.com/vi/3GS7EjN7KSk/mqdefault.jpg"
+        "name": "Flexiones con Peso Corporal",
+        "sets": 2,
+        "reps": "100",
+        "rest": "120s",
+        "notes": "MÁXIMAS REPETICIONES (AL FALLO)",
+        "videoUrl": "https://www.youtube.com/shorts/jqnnetMI-4s",
+        "imageUrl": "https://i.ytimg.com/vi/jqnnetMI-4s/mqdefault.jpg"
       },
       {
         "order": 2,
-        "name": "Zancada Trasera Alterna con Mancuernas/KTB",
-        "sets": 3,
-        "reps": "16",
-        "rest": "90s",
+        "name": "Sentadilla Trasera con Barra",
+        "isSuperset": true,
+        "items": [
+          {
+            "name": "Sentadilla Trasera con Barra",
+            "subOrder": 1,
+            "sets": 3,
+            "reps": "15",
+            "isSupersetStart": true,
+            "videoUrl": "https://youtu.be/FK5XU_gaxAE",
+            "imageUrl": "https://i.ytimg.com/vi/FK5XU_gaxAE/mqdefault.jpg"
+          },
+          {
+            "name": "Zancada Dinámica",
+            "subOrder": 2,
+            "sets": 3,
+            "reps": "24",
+            "notes": "12 por lado.",
+            "rest": "90s",
+            "videoUrl": "https://www.youtube.com/watch?v=eSAN1E5usJI",
+            "imageUrl": "https://i.ytimg.com/vi/eSAN1E5usJI/mqdefault.jpg"
+          }
+        ],
         "notes": "",
-        "videoUrl": "https://www.youtube.com/watch?v=Kzv73cEkTq4",
-        "imageUrl": "https://i.ytimg.com/vi/Kzv73cEkTq4/mqdefault.jpg"
+        "videoUrl": "https://youtu.be/FK5XU_gaxAE",
+        "imageUrl": "https://i.ytimg.com/vi/FK5XU_gaxAE/mqdefault.jpg"
       },
       {
         "order": 3,
-        "name": "Press Militar con Barra de Pie",
+        "name": "Press Militar en Multipower",
         "isSuperset": true,
         "items": [
           {
-            "name": "Press Militar con Barra de Pie",
+            "name": "Press Militar en Multipower",
             "subOrder": 1,
             "sets": 3,
-            "reps": "10",
+            "reps": "12",
             "isSupersetStart": true,
-            "videoUrl": "https://www.youtube.com/watch?v=idnuMZx6mS0",
-            "imageUrl": "https://i.ytimg.com/vi/idnuMZx6mS0/mqdefault.jpg"
+            "videoUrl": "https://www.youtube.com/watch?v=iATqshmFPnI",
+            "imageUrl": "https://i.ytimg.com/vi/iATqshmFPnI/mqdefault.jpg"
           },
           {
-            "name": "Elevaciones Laterales con Mancuernas",
+            "name": "Fondos de Tríceps con Pies en el Suelo",
             "subOrder": 2,
             "sets": 3,
-            "reps": "15",
+            "reps": "12",
             "rest": "90s",
-            "videoUrl": "https://youtu.be/rhmW_fhB4cs",
-            "imageUrl": "https://i.ytimg.com/vi/rhmW_fhB4cs/mqdefault.jpg"
+            "videoUrl": "https://youtube.com/shorts/7mpEJQC_gRk",
+            "imageUrl": "https://i.ytimg.com/vi/7mpEJQC_gRk/mqdefault.jpg",
+            "notes": ""
           }
         ],
         "notes": "",
-        "videoUrl": "https://www.youtube.com/watch?v=idnuMZx6mS0",
-        "imageUrl": "https://i.ytimg.com/vi/idnuMZx6mS0/mqdefault.jpg"
+        "videoUrl": "https://www.youtube.com/watch?v=iATqshmFPnI",
+        "imageUrl": "https://i.ytimg.com/vi/iATqshmFPnI/mqdefault.jpg"
       },
       {
         "order": 4,
-        "name": "Press Banca con Barra",
-        "isSuperset": true,
-        "items": [
-          {
-            "name": "Press Banca con Barra",
-            "subOrder": 1,
-            "sets": 3,
-            "reps": "15, 12, 10",
-            "isSupersetStart": true,
-            "videoUrl": "https://youtu.be/PKpsrFS2uac",
-            "imageUrl": "https://i.ytimg.com/vi/PKpsrFS2uac/mqdefault.jpg"
-          },
-          {
-            "name": "Fondos de Tríceps con Pies Elevados",
-            "subOrder": 2,
-            "sets": 3,
-            "reps": "15, 12, 10",
-            "rest": "90s",
-            "videoUrl": "https://youtube.com/shorts/FBttBh-aiVs",
-            "imageUrl": "https://i.ytimg.com/vi/FBttBh-aiVs/mqdefault.jpg"
-          }
-        ],
-        "notes": "",
-        "videoUrl": "https://youtu.be/PKpsrFS2uac",
-        "imageUrl": "https://i.ytimg.com/vi/PKpsrFS2uac/mqdefault.jpg"
-      },
-      {
-        "order": 5,
-        "name": "Step Up Lateral Alterno en Step",
+        "name": "HIIT 1:2",
         "isSuperset": true,
         "circuitDetails": {
-          "totalRounds": 5,
-          "restBetweenExercisesSeconds": 30,
-          "restBetweenRoundsSeconds": 30
+          "totalRounds": 2,
+          "restBetweenExercisesSeconds": 60,
+          "restBetweenRoundsSeconds": 60
         },
         "items": [
           {
-            "name": "Step Up Lateral Alterno en Step",
+            "name": "CARDIO - Correr (Sprint)",
             "subOrder": 1,
             "sets": 1,
             "reps": "30s",
             "isCircuitItem": true,
-            "videoUrl": "https://youtu.be/N26TyhPhSRI",
-            "imageUrl": "https://i.ytimg.com/vi/N26TyhPhSRI/mqdefault.jpg",
-            "notes": "Sin salto; escalón bajo y apoyo estable."
+            "videoUrl": "https://youtu.be/KKvRtNn904g",
+            "imageUrl": "https://i.ytimg.com/vi/KKvRtNn904g/mqdefault.jpg",
+            "notes": "Puedes hacerlo al aire libre si lo prefieres."
           },
           {
-            "name": "Thruster con Mancuernas",
+            "name": "CARDIO - Correr (Suave)",
             "subOrder": 2,
             "sets": 1,
             "reps": "30s",
             "isCircuitItem": true,
-            "notes": "Utiliza mancuernas de 8-10kg",
-            "videoUrl": "https://www.youtube.com/watch?v=5mTjKFubavs",
-            "imageUrl": "https://i.ytimg.com/vi/5mTjKFubavs/mqdefault.jpg"
+            "videoUrl": "https://youtu.be/KKvRtNn904g",
+            "imageUrl": "https://i.ytimg.com/vi/KKvRtNn904g/mqdefault.jpg",
+            "notes": "Puedes hacerlo al aire libre si lo prefieres."
           }
         ],
-        "notes": "",
-        "videoUrl": "https://youtu.be/N26TyhPhSRI",
-        "imageUrl": "https://i.ytimg.com/vi/N26TyhPhSRI/mqdefault.jpg"
+        "notes": "Haz el descanso a ritmo suave, pero no pares.",
+        "videoUrl": "https://youtu.be/KKvRtNn904g",
+        "imageUrl": "https://i.ytimg.com/vi/KKvRtNn904g/mqdefault.jpg"
       }
     ]
   },
   "dia2": {
-    "name": "Posterior IN-OUT",
+    "name": "Posterior HIIT",
     "exercises": [
       {
         "order": 1,
-        "name": "Jalón al Pecho Supino en Polea",
-        "sets": 4,
-        "reps": "8, 8, 10, 12",
-        "rest": "90s",
-        "notes": "",
-        "videoUrl": "https://youtu.be/rimdRzyIJkA",
-        "imageUrl": "https://i.ytimg.com/vi/rimdRzyIJkA/mqdefault.jpg"
+        "name": "Dominadas Asistidas en Máquina",
+        "sets": 2,
+        "reps": "100",
+        "rest": "120s",
+        "notes": "Pon el 50% de tu peso corporal y haz las máximas repeticiones.",
+        "videoUrl": "https://www.youtube.com/shorts/5OGBlINLP6w",
+        "imageUrl": "https://i.ytimg.com/vi/5OGBlINLP6w/mqdefault.jpg"
       },
       {
         "order": 2,
-        "name": "Peso Muerto Rumano con Barra",
-        "sets": 4,
-        "reps": "8, 8, 10, 12",
-        "rest": "90s",
-        "notes": "Baja lo que te permita tu movilidad de cadera (Espalda completamente recta).",
-        "videoUrl": "https://youtu.be/R7FKam5GyNw",
-        "imageUrl": "https://i.ytimg.com/vi/R7FKam5GyNw/mqdefault.jpg"
+        "name": "Zancada Trasera Alterna con Mancuernas/KTB",
+        "isSuperset": true,
+        "items": [
+          {
+            "name": "Zancada Trasera Alterna con Mancuernas/KTB",
+            "subOrder": 1,
+            "sets": 3,
+            "reps": "16",
+            "isSupersetStart": true,
+            "videoUrl": "https://www.youtube.com/watch?v=Kzv73cEkTq4",
+            "imageUrl": "https://i.ytimg.com/vi/Kzv73cEkTq4/mqdefault.jpg"
+          },
+          {
+            "name": "Sentadilla Goblet con Mancuerna/KTB (ExPLICADO)",
+            "subOrder": 2,
+            "sets": 3,
+            "reps": "15",
+            "rest": "90s",
+            "videoUrl": "https://www.youtube.com/shorts/tNu9bm3geqY",
+            "imageUrl": "https://i.ytimg.com/vi/tNu9bm3geqY/mqdefault.jpg"
+          }
+        ],
+        "notes": "",
+        "videoUrl": "https://www.youtube.com/watch?v=Kzv73cEkTq4",
+        "imageUrl": "https://i.ytimg.com/vi/Kzv73cEkTq4/mqdefault.jpg"
       },
       {
         "order": 3,
@@ -157,14 +167,13 @@ const workoutData = {
             "imageUrl": "https://i.ytimg.com/vi/uH9Hg4nWOG8/mqdefault.jpg"
           },
           {
-            "name": "Remo Renegade Alterno con Mancuernas",
+            "name": "Remo Renegade Alterno + Peso Muerto con Mancuernas",
             "subOrder": 2,
             "sets": 3,
-            "reps": "16",
+            "reps": "12",
             "rest": "90s",
-            "videoUrl": "https://www.youtube.com/watch?v=FjwFzYXSK70",
-            "imageUrl": "https://i.ytimg.com/vi/FjwFzYXSK70/mqdefault.jpg",
-            "notes": "Mantén la cadera sin que se mueva ni rote"
+            "videoUrl": "https://www.youtube.com/shorts/HH8uoLbhWSw",
+            "imageUrl": "https://i.ytimg.com/vi/HH8uoLbhWSw/mqdefault.jpg"
           }
         ],
         "notes": "",
@@ -173,165 +182,165 @@ const workoutData = {
       },
       {
         "order": 4,
-        "name": "Face Pull al Cuello en Polea Alta",
-        "isSuperset": true,
-        "items": [
-          {
-            "name": "Face Pull al Cuello en Polea Alta",
-            "subOrder": 1,
-            "sets": 3,
-            "reps": "15, 12, 10",
-            "isSupersetStart": true,
-            "videoUrl": "https://www.youtube.com/shorts/TaTjLum-_qI",
-            "imageUrl": "https://i.ytimg.com/vi/TaTjLum-_qI/mqdefault.jpg",
-            "notes": "Usa cuerda y lleva las manos hacia el cuello o la cara, separando los extremos. Mantén el tronco estable y controla la vuelta sin balancearte."
-          },
-          {
-            "name": "Curl Martillo con Cuerda en Polea Baja",
-            "subOrder": 2,
-            "sets": 3,
-            "reps": "15, 12, 10",
-            "rest": "90s",
-            "videoUrl": "https://www.youtube.com/shorts/fSTgTQr1WCk",
-            "imageUrl": "https://i.ytimg.com/vi/fSTgTQr1WCk/mqdefault.jpg",
-            "notes": ""
-          }
-        ],
-        "notes": "",
-        "videoUrl": "https://www.youtube.com/shorts/TaTjLum-_qI",
-        "imageUrl": "https://i.ytimg.com/vi/TaTjLum-_qI/mqdefault.jpg"
-      },
-      {
-        "order": 5,
-        "name": "Circuito IN-OUT. ",
+        "name": "HIIT 1:2",
         "isSuperset": true,
         "circuitDetails": {
-          "totalRounds": 5,
-          "restBetweenExercisesSeconds": 30,
-          "restBetweenRoundsSeconds": 30
+          "totalRounds": 2,
+          "restBetweenExercisesSeconds": 60,
+          "restBetweenRoundsSeconds": 60
         },
         "items": [
           {
-            "name": "Kettlebell - Swing Ruso",
+            "name": "CARDIO - Bicicleta (Ritmo Fuerte)",
             "subOrder": 1,
             "sets": 1,
             "reps": "30s",
             "isCircuitItem": true,
-            "notes": "Mancuerna de 10-12kg.",
-            "videoUrl": "https://youtu.be/eKN0tj8q6Qc",
-            "imageUrl": "https://i.ytimg.com/vi/eKN0tj8q6Qc/mqdefault.jpg"
+            "videoUrl": "https://www.youtube.com/watch?v=T4xdxoA4UzY",
+            "imageUrl": "https://i.ytimg.com/vi/T4xdxoA4UzY/mqdefault.jpg",
+            "notes": "Liberación."
           },
           {
-            "name": "Snatch + Thruster Unilat Alterno con Mancuerna",
+            "name": "CARDIO - Bicicleta (Ritmo Suave)",
             "subOrder": 2,
             "sets": 1,
             "reps": "30s",
             "isCircuitItem": true,
-            "videoUrl": "https://www.youtube.com/shorts/jNbG4xt8zCs",
-            "imageUrl": "https://i.ytimg.com/vi/jNbG4xt8zCs/mqdefault.jpg"
+            "videoUrl": "https://www.youtube.com/watch?v=r6iTJGOftHY",
+            "imageUrl": "https://i.ytimg.com/vi/r6iTJGOftHY/mqdefault.jpg",
+            "notes": ""
           }
         ],
-        "notes": "Mancuerna de 10-12kg.",
-        "videoUrl": "https://youtu.be/eKN0tj8q6Qc",
-        "imageUrl": "https://i.ytimg.com/vi/eKN0tj8q6Qc/mqdefault.jpg"
+        "notes": "Haz el descanso a ritmo suave, pero no pares.",
+        "videoUrl": "https://www.youtube.com/watch?v=T4xdxoA4UzY",
+        "imageUrl": "https://i.ytimg.com/vi/T4xdxoA4UzY/mqdefault.jpg"
       }
     ]
   },
   "dia3": {
-    "name": "Fullbody IN-OUT",
+    "name": "Torso HIIT",
     "exercises": [
       {
         "order": 1,
-        "name": "Curl con Barra Z",
-        "sets": 4,
-        "reps": "8, 8, 10, 12",
+        "name": "Curl Scott con Barra Z",
+        "sets": 3,
+        "reps": "10",
         "rest": "90s",
         "notes": "",
-        "videoUrl": "https://youtu.be/4gYLTjNaTmw",
-        "imageUrl": "https://i.ytimg.com/vi/4gYLTjNaTmw/mqdefault.jpg"
+        "videoUrl": "https://www.youtube.com/watch?v=-Rzppjmt6ag",
+        "imageUrl": "https://i.ytimg.com/vi/-Rzppjmt6ag/mqdefault.jpg"
       },
       {
         "order": 2,
-        "name": "Press Cerrado con Barra",
-        "sets": 4,
-        "reps": "8, 8, 10, 12",
+        "name": "Fondos en Paralelas con Peso Corporal",
+        "sets": 3,
+        "reps": "10",
         "rest": "90s",
-        "notes": "",
-        "videoUrl": "https://youtu.be/_062fQmtry8",
-        "imageUrl": "https://i.ytimg.com/vi/_062fQmtry8/mqdefault.jpg"
+        "notes": "Utiliza la máquina asistida o banda elástica si lo necesitas. ",
+        "videoUrl": "https://youtube.com/shorts/om9U8WY5HoY",
+        "imageUrl": "https://i.ytimg.com/vi/om9U8WY5HoY/mqdefault.jpg"
       },
       {
         "order": 3,
-        "name": "Sentadilla Trasera en Multipower",
-        "sets": 3,
-        "reps": "8",
-        "rest": "90s",
+        "name": "Press Militar Sentado con Mancuernas",
+        "isSuperset": true,
+        "items": [
+          {
+            "name": "Press Militar Sentado con Mancuernas",
+            "subOrder": 1,
+            "sets": 3,
+            "reps": "12",
+            "isSupersetStart": true,
+            "videoUrl": "https://www.youtube.com/watch?v=_IMpMCr87Cg",
+            "imageUrl": "https://i.ytimg.com/vi/_IMpMCr87Cg/mqdefault.jpg",
+            "notes": ""
+          },
+          {
+            "name": "Curl con Mancuernas Sentado en Banco Inclinado",
+            "subOrder": 2,
+            "sets": 3,
+            "reps": "12",
+            "videoUrl": "https://youtu.be/S32a3nYiWko",
+            "imageUrl": "https://i.ytimg.com/vi/S32a3nYiWko/mqdefault.jpg"
+          },
+          {
+            "name": "Flexiones Agarre Estrecho",
+            "subOrder": 3,
+            "sets": 3,
+            "reps": "12",
+            "rest": "90s",
+            "videoUrl": "https://youtu.be/9o2ldyYStO8",
+            "imageUrl": "https://i.ytimg.com/vi/9o2ldyYStO8/mqdefault.jpg",
+            "notes": ""
+          }
+        ],
         "notes": "",
-        "videoUrl": "https://youtu.be/la-dqygoIuk",
-        "imageUrl": "https://i.ytimg.com/vi/la-dqygoIuk/mqdefault.jpg"
+        "videoUrl": "https://www.youtube.com/watch?v=_IMpMCr87Cg",
+        "imageUrl": "https://i.ytimg.com/vi/_IMpMCr87Cg/mqdefault.jpg"
       },
       {
         "order": 4,
-        "name": "Curl Martillo con Mancuernas",
+        "name": "Remo Contralat Unilat con Mancuerna",
         "isSuperset": true,
         "items": [
           {
-            "name": "Curl Martillo con Mancuernas",
+            "name": "Remo Contralat Unilat con Mancuerna",
             "subOrder": 1,
             "sets": 3,
-            "reps": "15, 12, 10",
+            "reps": "10",
             "isSupersetStart": true,
-            "videoUrl": "https://youtu.be/fcFsPoJY9lg",
-            "imageUrl": "https://i.ytimg.com/vi/fcFsPoJY9lg/mqdefault.jpg"
+            "videoUrl": "https://youtube.com/shorts/O7PAUd4ZMB4",
+            "imageUrl": "https://i.ytimg.com/vi/O7PAUd4ZMB4/mqdefault.jpg",
+            "notes": ""
           },
           {
-            "name": "Extensión Tríceps Trasnuca Unilateral con Mancuerna",
+            "name": "Peso Muerto Rumano con Mancuernas/KTB",
             "subOrder": 2,
             "sets": 3,
-            "reps": "15, 12, 10",
+            "reps": "12",
             "rest": "90s",
-            "videoUrl": "https://youtu.be/jGTquNttoRU",
-            "imageUrl": "https://i.ytimg.com/vi/jGTquNttoRU/mqdefault.jpg"
+            "videoUrl": "https://www.youtube.com/shorts/SMll4DOYvEs",
+            "imageUrl": "https://i.ytimg.com/vi/SMll4DOYvEs/mqdefault.jpg",
+            "notes": "Espalda recta en todo momento"
           }
         ],
         "notes": "",
-        "videoUrl": "https://youtu.be/fcFsPoJY9lg",
-        "imageUrl": "https://i.ytimg.com/vi/fcFsPoJY9lg/mqdefault.jpg"
+        "videoUrl": "https://youtube.com/shorts/O7PAUd4ZMB4",
+        "imageUrl": "https://i.ytimg.com/vi/O7PAUd4ZMB4/mqdefault.jpg"
       },
       {
         "order": 5,
-        "name": "Circuito IN-OUT. ",
+        "name": "HIIT 1:2",
         "isSuperset": true,
         "circuitDetails": {
-          "totalRounds": 5,
-          "restBetweenExercisesSeconds": 30,
-          "restBetweenRoundsSeconds": 30
+          "totalRounds": 2,
+          "restBetweenExercisesSeconds": 60,
+          "restBetweenRoundsSeconds": 60
         },
         "items": [
           {
-            "name": "Remo Renegade + Flexión con Mancuernas",
+            "name": "Cardio - Remo en Máquina",
             "subOrder": 1,
             "sets": 1,
             "reps": "30s",
             "isCircuitItem": true,
-            "notes": "Utiliza mancuernas de 8-10kg para ambos ejercicios.",
-            "videoUrl": "https://www.youtube.com/shorts/hLPJik1MaaY",
-            "imageUrl": "https://i.ytimg.com/vi/hLPJik1MaaY/mqdefault.jpg"
+            "videoUrl": "https://www.youtube.com/watch?v=kX7ccUa7Nwc",
+            "imageUrl": "https://i.ytimg.com/vi/kX7ccUa7Nwc/mqdefault.jpg"
           },
           {
-            "name": "Zancadas Caminando con Mancuernas/KTB",
+            "name": "Assault Bike",
             "subOrder": 2,
             "sets": 1,
             "reps": "30s",
             "isCircuitItem": true,
-            "videoUrl": "https://youtu.be/7tRy9X0ibnk",
-            "imageUrl": "https://i.ytimg.com/vi/7tRy9X0ibnk/mqdefault.jpg",
-            "notes": "Zancadas cortas como en el vídeo para priorizar trabajo de cuádriceps. Talón del pie delantero a la altura de la rodilla trasera."
+            "videoUrl": "https://www.youtube.com/watch?v=AqDZi0p7kN4",
+            "imageUrl": "https://i.ytimg.com/vi/AqDZi0p7kN4/mqdefault.jpg",
+            "notes": ""
           }
         ],
-        "notes": "Utiliza mancuernas de 8-10kg para ambos ejercicios.",
-        "videoUrl": "https://www.youtube.com/shorts/hLPJik1MaaY",
-        "imageUrl": "https://i.ytimg.com/vi/hLPJik1MaaY/mqdefault.jpg"
+        "notes": "",
+        "videoUrl": "https://www.youtube.com/watch?v=kX7ccUa7Nwc",
+        "imageUrl": "https://i.ytimg.com/vi/kX7ccUa7Nwc/mqdefault.jpg"
       }
     ]
   },
@@ -660,59 +669,19 @@ const workoutData = {
 };
 
 const exerciseAlternatives = {
-  "Press Banca Inclinado en Multipower": [
+  "Press Militar en Multipower": [
     {
-      "name": "Press Inclinado con Mancuernas",
-      "videoUrl": "https://youtu.be/ZE4M73kXB5A",
-      "imageUrl": "https://i.ytimg.com/vi/ZE4M73kXB5A/mqdefault.jpg",
-      "notes": ""
+      "name": "Press Militar en Máquina",
+      "videoUrl": "https://www.youtube.com/shorts/48CmkF61E7M",
+      "imageUrl": "https://i.ytimg.com/vi/48CmkF61E7M/mqdefault.jpg",
+      "notes": "Ajusta el asiento y mantén la espalda apoyada. Empuja por encima de la cabeza con control, sin compensar arqueando la zona lumbar."
     }
   ],
-  "Press Militar con Barra de Pie": [
+  "Curl Scott con Barra Z": [
     {
-      "name": "Press Militar Sentado con Mancuernas",
-      "videoUrl": "https://www.youtube.com/watch?v=_IMpMCr87Cg",
-      "imageUrl": "https://i.ytimg.com/vi/_IMpMCr87Cg/mqdefault.jpg",
-      "notes": ""
-    }
-  ],
-  "Press Banca con Barra": [
-    {
-      "name": "Press Banca en Multipower",
-      "videoUrl": "https://youtu.be/w-5ovE5O5iU",
-      "imageUrl": "https://i.ytimg.com/vi/w-5ovE5O5iU/mqdefault.jpg",
-      "notes": ""
-    }
-  ],
-  "Jalón al Pecho Supino en Polea": [
-    {
-      "name": "Jalón al Pecho en Polea",
-      "videoUrl": "https://youtu.be/GYIhmy1P4vY",
-      "imageUrl": "https://i.ytimg.com/vi/GYIhmy1P4vY/mqdefault.jpg",
-      "notes": ""
-    }
-  ],
-  "Peso Muerto Rumano con Barra": [
-    {
-      "name": "Peso Muerto Rumano con Mancuernas/KTB",
-      "videoUrl": "https://www.youtube.com/shorts/SMll4DOYvEs",
-      "imageUrl": "https://i.ytimg.com/vi/SMll4DOYvEs/mqdefault.jpg",
-      "notes": "Espalda recta en todo momento"
-    }
-  ],
-  "Remo Unilat con Mancuerna/KTB (Explicado)": [
-    {
-      "name": "Remo Gironda en Polea",
-      "videoUrl": "https://youtube.com/shorts/11xkWdyYWus",
-      "imageUrl": "https://i.ytimg.com/vi/11xkWdyYWus/mqdefault.jpg",
-      "notes": ""
-    }
-  ],
-  "Sentadilla Trasera en Multipower": [
-    {
-      "name": "Sentadilla Trasera con Barra",
-      "videoUrl": "https://youtu.be/FK5XU_gaxAE",
-      "imageUrl": "https://i.ytimg.com/vi/FK5XU_gaxAE/mqdefault.jpg",
+      "name": "Curl Araña con Barra Z",
+      "videoUrl": "https://www.youtube.com/shorts/ZGa2E8bi9Eg",
+      "imageUrl": "https://i.ytimg.com/vi/ZGa2E8bi9Eg/mqdefault.jpg",
       "notes": ""
     }
   ]
