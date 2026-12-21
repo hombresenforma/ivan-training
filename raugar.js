@@ -1,30 +1,28 @@
 // Titulo: P3_3D_APFB_INOUT_2_HOME_MULTIESTACION
-// Notas: V2: principales indicados con 4 series a 8, 8, 10, 12; circuitos de cinco vueltas.
-// Adaptación Raúl 04/12/2026: multiestación con poleas alta y baja, dominadas, multipower, mancuernas y banco reclinable. Separados press militar/laterales y remo unilateral/remo renegado; 90 s entre series. Se mantienen los otros bloques de superserie y sus 90 s. Circuitos finales controlados sin saltos para limitar la acumulación de trabajo de rodilla; se conserva el trabajo de fuerza de pierna. No acumular automáticamente todos los ejercicios de pierna en otra sesión.
-
+// Notas: Adaptación Raúl 21/12/2026: 3 días de torso empuje/tracción/completo. Material: multiestación de UNA polea alta o baja, dominadas, multipower, mancuernas, banco reclinable. Monopolea: todos los ejercicios de polea individuales, sin ocupar dos estaciones. Principales 120s; más fuerza de torso y variedad. Circuitos 3 vueltas de torso/abdomen. Pierna: solo 2x12 puente de glúteo suave opcional según recuperación; no añadir pliometría, saltos, carrera, sentadillas, zancadas ni rumano a nuestra rutina. Trabajo externo de rodilla lunes/miércoles/viernes; ordenar nuestras sesiones martes/jueves/fin de semana según recuperación.
 const workoutData = {
   "dia1": {
-    "name": "Anterior IN-OUT",
+    "name": "Torso empuje",
     "exercises": [
       {
         "order": 1,
         "name": "Press Banca Inclinado en Multipower",
         "sets": 4,
         "reps": "8, 8, 10, 12",
-        "rest": "90s",
-        "notes": "",
+        "rest": "120s",
+        "notes": "Progresar carga con técnica y 1–2 reps en recámara.",
         "videoUrl": "https://youtu.be/3GS7EjN7KSk",
         "imageUrl": "https://i.ytimg.com/vi/3GS7EjN7KSk/mqdefault.jpg"
       },
       {
-        "order": 2,
-        "name": "Zancada Trasera Alterna con Mancuernas/KTB",
+        "name": "Aperturas en Banco Inclinado con Mancuernas",
         "sets": 3,
-        "reps": "16",
+        "reps": "12",
         "rest": "90s",
         "notes": "",
-        "videoUrl": "https://www.youtube.com/watch?v=Kzv73cEkTq4",
-        "imageUrl": "https://i.ytimg.com/vi/Kzv73cEkTq4/mqdefault.jpg"
+        "videoUrl": "https://youtu.be/Lx8d28YlcbQ",
+        "imageUrl": "https://i.ytimg.com/vi/Lx8d28YlcbQ/mqdefault.jpg",
+        "order": 2
       },
       {
         "name": "Press Militar Sentado con Mancuernas",
@@ -47,41 +45,41 @@ const workoutData = {
         "order": 4
       },
       {
-        "order": 5,
         "name": "Press Banca en Multipower",
-        "isSuperset": true,
-        "items": [
-          {
-            "name": "Press Banca en Multipower",
-            "subOrder": 1,
-            "sets": 3,
-            "reps": "15, 12, 10",
-            "isSupersetStart": true,
-            "videoUrl": "https://youtu.be/w-5ovE5O5iU",
-            "imageUrl": "https://i.ytimg.com/vi/w-5ovE5O5iU/mqdefault.jpg",
-            "notes": ""
-          },
-          {
-            "name": "Fondos de Tríceps con Pies Elevados",
-            "subOrder": 2,
-            "sets": 3,
-            "reps": "15, 12, 10",
-            "rest": "90s",
-            "videoUrl": "https://youtube.com/shorts/FBttBh-aiVs",
-            "imageUrl": "https://i.ytimg.com/vi/FBttBh-aiVs/mqdefault.jpg",
-            "notes": ""
-          }
-        ],
-        "notes": "",
+        "sets": 3,
+        "reps": "15, 12, 10",
         "videoUrl": "https://youtu.be/w-5ovE5O5iU",
-        "imageUrl": "https://i.ytimg.com/vi/w-5ovE5O5iU/mqdefault.jpg"
+        "imageUrl": "https://i.ytimg.com/vi/w-5ovE5O5iU/mqdefault.jpg",
+        "notes": "Termina todas las series antes del siguiente ejercicio.",
+        "rest": "90s",
+        "order": 5
       },
       {
-        "order": 6,
+        "name": "Fondos de Tríceps con Pies Elevados",
+        "sets": 3,
+        "reps": "15, 12, 10",
+        "rest": "90s",
+        "videoUrl": "https://youtube.com/shorts/FBttBh-aiVs",
+        "imageUrl": "https://i.ytimg.com/vi/FBttBh-aiVs/mqdefault.jpg",
+        "notes": "Termina todas las series antes del siguiente ejercicio.",
+        "order": 6
+      },
+      {
+        "name": "Extensión de Tríceps en Polea con Cuerda",
+        "sets": 3,
+        "reps": "12",
+        "rest": "75s",
+        "notes": "",
+        "videoUrl": "https://youtube.com/shorts/Eqi6CSuPbUQ",
+        "imageUrl": "https://i.ytimg.com/vi/Eqi6CSuPbUQ/mqdefault.jpg",
+        "order": 7
+      },
+      {
+        "order": 8,
         "name": "Circuito final controlado",
         "isSuperset": true,
         "circuitDetails": {
-          "totalRounds": 5,
+          "totalRounds": 3,
           "restBetweenExercisesSeconds": 30,
           "restBetweenRoundsSeconds": 30
         },
@@ -107,34 +105,34 @@ const workoutData = {
             "imageUrl": "https://i.ytimg.com/vi/KizkN2buzMw/mqdefault.jpg"
           }
         ],
-        "notes": "5 vueltas. Sin saltos ni trabajo explosivo de rodilla.",
+        "notes": "3 vueltas controladas. Solo torso y abdomen, sin saltos. En la única polea, un ejercicio cada vez.",
         "videoUrl": "https://youtu.be/DQ4wYExQRJo",
         "imageUrl": "https://i.ytimg.com/vi/DQ4wYExQRJo/mqdefault.jpg"
       }
     ]
   },
   "dia2": {
-    "name": "Posterior IN-OUT",
+    "name": "Torso tracción",
     "exercises": [
       {
         "order": 1,
         "name": "Jalón al Pecho Supino en Polea",
         "sets": 4,
         "reps": "8, 8, 10, 12",
-        "rest": "90s",
-        "notes": "",
+        "rest": "120s",
+        "notes": "Progresar carga con técnica y 1–2 reps en recámara.",
         "videoUrl": "https://youtu.be/rimdRzyIJkA",
         "imageUrl": "https://i.ytimg.com/vi/rimdRzyIJkA/mqdefault.jpg"
       },
       {
-        "order": 2,
-        "name": "Peso Muerto Rumano con Mancuernas/KTB",
-        "sets": 4,
-        "reps": "8, 8, 10, 12",
+        "name": "Remo Gironda en Polea",
+        "sets": 3,
+        "reps": "10",
         "rest": "90s",
-        "notes": "Espalda recta en todo momento",
-        "videoUrl": "https://www.youtube.com/shorts/SMll4DOYvEs",
-        "imageUrl": "https://i.ytimg.com/vi/SMll4DOYvEs/mqdefault.jpg"
+        "notes": "",
+        "videoUrl": "https://youtube.com/shorts/11xkWdyYWus",
+        "imageUrl": "https://i.ytimg.com/vi/11xkWdyYWus/mqdefault.jpg",
+        "order": 2
       },
       {
         "name": "Remo Unilat con Mancuerna/KTB (Explicado)",
@@ -147,51 +145,51 @@ const workoutData = {
         "order": 3
       },
       {
-        "name": "Remo Renegade Alterno con Mancuernas",
+        "name": "Pull Over en Polea Alta",
         "sets": 3,
-        "reps": "16",
-        "rest": "90s",
-        "videoUrl": "https://www.youtube.com/watch?v=FjwFzYXSK70",
-        "imageUrl": "https://i.ytimg.com/vi/FjwFzYXSK70/mqdefault.jpg",
-        "notes": "Mantén la cadera sin que se mueva ni rote Realizar todas las series de este ejercicio antes de pasar al siguiente.",
+        "reps": "12",
+        "rest": "75s",
+        "notes": "",
+        "videoUrl": "https://www.youtube.com/shorts/zWGbrVxoUpk",
+        "imageUrl": "https://i.ytimg.com/vi/zWGbrVxoUpk/mqdefault.jpg",
         "order": 4
       },
       {
-        "order": 5,
         "name": "Face Pull al Cuello en Polea Alta",
-        "isSuperset": true,
-        "items": [
-          {
-            "name": "Face Pull al Cuello en Polea Alta",
-            "subOrder": 1,
-            "sets": 3,
-            "reps": "15, 12, 10",
-            "isSupersetStart": true,
-            "videoUrl": "https://www.youtube.com/shorts/TaTjLum-_qI",
-            "imageUrl": "https://i.ytimg.com/vi/TaTjLum-_qI/mqdefault.jpg",
-            "notes": "Usa cuerda y lleva las manos hacia el cuello o la cara, separando los extremos. Mantén el tronco estable y controla la vuelta sin balancearte."
-          },
-          {
-            "name": "Curl Martillo con Cuerda en Polea Baja",
-            "subOrder": 2,
-            "sets": 3,
-            "reps": "15, 12, 10",
-            "rest": "90s",
-            "videoUrl": "https://www.youtube.com/shorts/fSTgTQr1WCk",
-            "imageUrl": "https://i.ytimg.com/vi/fSTgTQr1WCk/mqdefault.jpg",
-            "notes": ""
-          }
-        ],
-        "notes": "Usa cuerda y lleva las manos hacia el cuello o la cara, separando los extremos. Mantén el tronco estable y controla la vuelta sin balancearte.",
+        "sets": 3,
+        "reps": "15, 12, 10",
         "videoUrl": "https://www.youtube.com/shorts/TaTjLum-_qI",
-        "imageUrl": "https://i.ytimg.com/vi/TaTjLum-_qI/mqdefault.jpg"
+        "imageUrl": "https://i.ytimg.com/vi/TaTjLum-_qI/mqdefault.jpg",
+        "notes": "Usa cuerda y lleva las manos hacia el cuello o la cara, separando los extremos. Mantén el tronco estable y controla la vuelta sin balancearte. Termina todas las series antes del siguiente ejercicio.",
+        "rest": "90s",
+        "order": 5
       },
       {
-        "order": 6,
+        "name": "Curl Martillo con Cuerda en Polea Baja",
+        "sets": 3,
+        "reps": "15, 12, 10",
+        "rest": "90s",
+        "videoUrl": "https://www.youtube.com/shorts/fSTgTQr1WCk",
+        "imageUrl": "https://i.ytimg.com/vi/fSTgTQr1WCk/mqdefault.jpg",
+        "notes": "Termina todas las series antes del siguiente ejercicio.",
+        "order": 6
+      },
+      {
+        "name": "Curl con Mancuernas Sentado en Banco Inclinado",
+        "sets": 3,
+        "reps": "10",
+        "rest": "75s",
+        "notes": "",
+        "videoUrl": "https://youtu.be/S32a3nYiWko",
+        "imageUrl": "https://i.ytimg.com/vi/S32a3nYiWko/mqdefault.jpg",
+        "order": 7
+      },
+      {
+        "order": 8,
         "name": "Circuito final controlado",
         "isSuperset": true,
         "circuitDetails": {
-          "totalRounds": 5,
+          "totalRounds": 3,
           "restBetweenExercisesSeconds": 30,
           "restBetweenRoundsSeconds": 30
         },
@@ -217,21 +215,21 @@ const workoutData = {
             "notes": "Controlado, sin saltos. En ejercicios alternos reparte el tiempo entre lados."
           }
         ],
-        "notes": "5 vueltas. Sin saltos ni trabajo explosivo de rodilla.",
+        "notes": "3 vueltas controladas. Solo torso y abdomen, sin saltos. En la única polea, un ejercicio cada vez.",
         "videoUrl": "https://youtu.be/0CteMtiMChQ",
         "imageUrl": "https://i.ytimg.com/vi/0CteMtiMChQ/mqdefault.jpg"
       }
     ]
   },
   "dia3": {
-    "name": "Fullbody IN-OUT",
+    "name": "Torso completo",
     "exercises": [
       {
         "order": 1,
         "name": "Curl con Mancuernas de Pie",
         "sets": 4,
         "reps": "8, 8, 10, 12",
-        "rest": "90s",
+        "rest": "120s",
         "notes": "",
         "videoUrl": "https://youtu.be/8STuQuoDMR0",
         "imageUrl": "https://i.ytimg.com/vi/8STuQuoDMR0/mqdefault.jpg"
@@ -241,57 +239,67 @@ const workoutData = {
         "name": "Press Cerrado en Banco Inclinado con Mancuernas",
         "sets": 4,
         "reps": "8, 8, 10, 12",
-        "rest": "90s",
+        "rest": "120s",
         "notes": "",
         "videoUrl": "https://youtu.be/tdh7LSxUj1s",
         "imageUrl": "https://i.ytimg.com/vi/tdh7LSxUj1s/mqdefault.jpg"
       },
       {
-        "order": 3,
-        "name": "Sentadilla Trasera en Multipower",
-        "sets": 3,
-        "reps": "8",
+        "name": "Remo Seal con Mancuernas",
+        "sets": 4,
+        "reps": "10",
         "rest": "90s",
-        "notes": "",
-        "videoUrl": "https://youtu.be/la-dqygoIuk",
-        "imageUrl": "https://i.ytimg.com/vi/la-dqygoIuk/mqdefault.jpg"
+        "notes": "Trata de despegar el pecho al final del movimiento",
+        "videoUrl": "https://www.youtube.com/shorts/6tLfn99dO8o",
+        "imageUrl": "https://i.ytimg.com/vi/6tLfn99dO8o/mqdefault.jpg",
+        "order": 3
       },
       {
-        "order": 4,
         "name": "Curl Martillo con Mancuernas",
-        "isSuperset": true,
-        "items": [
-          {
-            "name": "Curl Martillo con Mancuernas",
-            "subOrder": 1,
-            "sets": 3,
-            "reps": "15, 12, 10",
-            "isSupersetStart": true,
-            "videoUrl": "https://youtu.be/fcFsPoJY9lg",
-            "imageUrl": "https://i.ytimg.com/vi/fcFsPoJY9lg/mqdefault.jpg",
-            "notes": ""
-          },
-          {
-            "name": "Extensión Tríceps Trasnuca Unilateral con Mancuerna",
-            "subOrder": 2,
-            "sets": 3,
-            "reps": "15, 12, 10",
-            "rest": "90s",
-            "videoUrl": "https://youtu.be/jGTquNttoRU",
-            "imageUrl": "https://i.ytimg.com/vi/jGTquNttoRU/mqdefault.jpg",
-            "notes": ""
-          }
-        ],
-        "notes": "",
+        "sets": 3,
+        "reps": "15, 12, 10",
         "videoUrl": "https://youtu.be/fcFsPoJY9lg",
-        "imageUrl": "https://i.ytimg.com/vi/fcFsPoJY9lg/mqdefault.jpg"
+        "imageUrl": "https://i.ytimg.com/vi/fcFsPoJY9lg/mqdefault.jpg",
+        "notes": "Termina todas las series antes del siguiente ejercicio.",
+        "rest": "90s",
+        "order": 4
       },
       {
-        "order": 5,
+        "name": "Extensión Tríceps Trasnuca Unilateral con Mancuerna",
+        "sets": 3,
+        "reps": "15, 12, 10",
+        "rest": "90s",
+        "videoUrl": "https://youtu.be/jGTquNttoRU",
+        "imageUrl": "https://i.ytimg.com/vi/jGTquNttoRU/mqdefault.jpg",
+        "notes": "Termina todas las series antes del siguiente ejercicio.",
+        "order": 5
+      },
+      {
+        "name": "Elevaciones Laterales en Polea",
+        "sets": 3,
+        "reps": "15",
+        "rest": "75s",
+        "notes": "",
+        "videoUrl": "https://youtu.be/UxII1sPTa9U",
+        "imageUrl": "https://i.ytimg.com/vi/UxII1sPTa9U/mqdefault.jpg",
+        "order": 6
+      },
+      {
+        "name": "Cuerpo Libre - Glute Bridge - Normal",
+        "sets": 2,
+        "reps": "12",
+        "rest": "60s",
+        "notes": "ACCESORIO OPCIONAL: muy suave, RIR 4 o más. Omitir si la carga externa de rodilla o la recuperación no lo permiten; no sustituye ni modifica la pauta externa.",
+        "videoUrl": "https://youtu.be/D04hX-R8LsA",
+        "imageUrl": "https://i.ytimg.com/vi/D04hX-R8LsA/mqdefault.jpg",
+        "order": 7
+      },
+      {
+        "order": 8,
         "name": "Circuito final controlado",
         "isSuperset": true,
         "circuitDetails": {
-          "totalRounds": 5,
+          "totalRounds": 3,
           "restBetweenExercisesSeconds": 30,
           "restBetweenRoundsSeconds": 30
         },
@@ -307,24 +315,23 @@ const workoutData = {
             "imageUrl": "https://i.ytimg.com/vi/IBlAMf7LYvI/mqdefault.jpg"
           },
           {
-            "name": "Cuerpo Libre - Glute Bridge - Normal",
-            "subOrder": 2,
+            "name": "Crunch - V Agrupado",
             "sets": 1,
             "reps": "30s",
-            "isCircuitItem": true,
-            "videoUrl": "https://youtu.be/D04hX-R8LsA",
-            "imageUrl": "https://i.ytimg.com/vi/D04hX-R8LsA/mqdefault.jpg",
-            "notes": "Controlado, sin saltos. En ejercicios alternos reparte el tiempo entre lados."
+            "notes": "Controlado, sin saltos.",
+            "videoUrl": "https://youtu.be/bS10OysdlLg",
+            "imageUrl": "https://i.ytimg.com/vi/bS10OysdlLg/mqdefault.jpg",
+            "subOrder": 2,
+            "isCircuitItem": true
           }
         ],
-        "notes": "5 vueltas. Sin saltos ni trabajo explosivo de rodilla.",
+        "notes": "3 vueltas controladas. Solo torso y abdomen, sin saltos. En la única polea, un ejercicio cada vez.",
         "videoUrl": "https://youtu.be/IBlAMf7LYvI",
         "imageUrl": "https://i.ytimg.com/vi/IBlAMf7LYvI/mqdefault.jpg"
       }
     ]
   }
 };
-
 const exerciseAlternatives = {
   "Press Banca Inclinado en Multipower": [
     {
@@ -339,22 +346,6 @@ const exerciseAlternatives = {
       "name": "Jalón al Pecho en Polea",
       "videoUrl": "https://youtu.be/GYIhmy1P4vY",
       "imageUrl": "https://i.ytimg.com/vi/GYIhmy1P4vY/mqdefault.jpg",
-      "notes": ""
-    }
-  ],
-  "Remo Unilat con Mancuerna/KTB (Explicado)": [
-    {
-      "name": "Remo Gironda en Polea",
-      "videoUrl": "https://youtube.com/shorts/11xkWdyYWus",
-      "imageUrl": "https://i.ytimg.com/vi/11xkWdyYWus/mqdefault.jpg",
-      "notes": ""
-    }
-  ],
-  "Sentadilla Trasera en Multipower": [
-    {
-      "name": "Sentadilla Goblet con Mancuerna/KTB (ExPLICADO)",
-      "videoUrl": "https://www.youtube.com/shorts/tNu9bm3geqY",
-      "imageUrl": "https://i.ytimg.com/vi/tNu9bm3geqY/mqdefault.jpg",
       "notes": ""
     }
   ]
