@@ -1,621 +1,452 @@
-// Titulo: P22_4D_TORPIER_MIXTO_1
-// Notas: Base de catálogo P22_4D_TORPIER_MIXTO_1. El catálogo no aporta descripción propia: el código distribuye 4 días de torso PUSH, torso PULL, pierna posterior completa y torso accesorios. Adaptación para gimnasio concurrido: superseries en una zona de mancuernas, una sola polea en el plan principal (jalón neutro), alternativas publicadas para todos los ejercicios individuales y 16 series efectivas de pierna en una sesión. Conserva series y objetivos del P22 (rangos convertidos al extremo superior). Dropset final en el segundo básico de cada día por indicación de Iván; resto con RIR 3 y sin fallo técnico. Separar pierna del fútbol. Descansos de superseries 90 s. Duración estimada 45-60 min en torso y 45-55 min en pierna incluyendo aproximaciones.
-
-// Ajuste 23/11/2026: pierna completa; sentadilla trasera con talones elevados como principal y prensa como alternativa. Extensión de cuádriceps final 3x12. DROPSET real en última serie del segundo básico de cada día.
+// Titulo: P26_4D_WEIDER_SUPERSERIES_1_DANI
+// Notas: Cuatro días de gimnasio, dos superseries por sesión y calentamiento ligero 2x10. Pecho y bíceps, pierna, espalda y tríceps, hombros y abdomen. Retoma con cargas cómodas, dejando 3 repeticiones en recámara la primera semana y 2 después. Sin dropsets ni rest-pause. Usa las alternativas cuando se ocupe una estación. Separa pierna del fútbol. Prevé 45-60 minutos por sesión.
 
 const workoutData = {
   "dia1": {
-    "name": "Torso Completo (PUSH)",
+    "name": "Pecho + bíceps",
     "exercises": [
       {
         "order": 1,
-        "name": "Movilidad - Muñecas",
+        "name": "Flexiones con Peso Corporal",
         "isWarmup": true,
+        "sets": 2,
+        "reps": "10",
+        "rest": "45s",
+        "notes": "Calentamiento de pre-fatiga ligera: carga baja, sin fallo y con al menos 4 repeticiones en recámara. Completa ambos lados si es unilateral. Después realiza las aproximaciones del básico; no sustituyen estas 2 series.",
+        "videoUrl": "https://www.youtube.com/shorts/jqnnetMI-4s",
+        "imageUrl": "https://i.ytimg.com/vi/jqnnetMI-4s/mqdefault.jpg"
+      },
+      {
+        "name": "Press Banca en Multipower",
+        "sets": 4,
+        "reps": "12, 10, 8, 6",
+        "rest": "150s",
+        "notes": "Pirámide: aumenta carga al bajar repeticiones, manteniendo RIR 2. Usa topes y registra el mismo ajuste.",
+        "videoUrl": "https://youtu.be/w-5ovE5O5iU",
+        "imageUrl": "https://i.ytimg.com/vi/w-5ovE5O5iU/mqdefault.jpg",
+        "order": 2
+      },
+      {
+        "name": "Aperturas en Banco con Mancuernas",
         "isSuperset": true,
         "items": [
           {
-            "name": "Movilidad - Muñecas",
-            "subOrder": 1,
-            "sets": 2,
-            "reps": "10",
-            "isSupersetStart": true,
-            "videoUrl": "https://youtu.be/LchMtqRxkUw",
-            "imageUrl": "https://i.ytimg.com/vi/LchMtqRxkUw/mqdefault.jpg",
-            "notes": "Calentamiento ligero sin fatiga. Cuidado con los apoyos.",
-            "isWarmup": true
-          },
-          {
-            "name": "Movilidad - Cintura Escapular",
-            "subOrder": 2,
-            "sets": 2,
-            "reps": "10",
-            "rest": "90s",
-            "videoUrl": "https://youtu.be/qFt3RmTDmXI",
-            "imageUrl": "https://i.ytimg.com/vi/qFt3RmTDmXI/mqdefault.jpg",
-            "notes": "Calentamiento ligero sin fatiga. Estabilizando el tronco con mucho control motor.",
-            "isWarmup": true
-          }
-        ],
-        "notes": "Completa los ejercicios con el mismo material y zona de mancuernas. No reserves estaciones distintas. Descansa 90 s al acabar cada vuelta.",
-        "videoUrl": "https://youtu.be/LchMtqRxkUw",
-        "imageUrl": "https://i.ytimg.com/vi/LchMtqRxkUw/mqdefault.jpg"
-      },
-      {
-        "order": 2,
-        "name": "Press Banca en Máquina",
-        "sets": 3,
-        "reps": "6, 10, 10",
-        "rest": "90s",
-        "notes": "Ajusta el asiento para que las empuñaduras queden a la altura del pecho. Mantén la espalda apoyada y las muñecas alineadas; empuja y vuelve con control, sin rebotes. Mantén 3 repeticiones en recámara, sin fallo ni técnicas intensivas. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa.",
-        "videoUrl": "https://www.youtube.com/watch?v=lw4uUkBl_HE",
-        "imageUrl": "https://i.ytimg.com/vi/lw4uUkBl_HE/mqdefault.jpg"
-      },
-      {
-        "order": 3,
-        "name": "Remo Seal con Mancuernas",
-        "sets": 3,
-        "reps": "8, 12, 12",
-        "rest": "90s",
-        "notes": "Trata de despegar el pecho al final del movimiento Primeras series con 3 repeticiones en recámara. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa. Última serie DROPSET: completa el objetivo, reduce la carga aproximadamente un 20-25% y continúa con repeticiones controladas, sin pausa y sin llegar al fallo técnico. Una sola bajada. ",
-        "videoUrl": "https://www.youtube.com/shorts/6tLfn99dO8o",
-        "imageUrl": "https://i.ytimg.com/vi/6tLfn99dO8o/mqdefault.jpg",
-        "setTechniques": {
-          "3": "DROPSET"
-        }
-      },
-      {
-        "order": 4,
-        "name": "Press Militar Unilat de Pie con Mancuerna/KTB",
-        "isSuperset": true,
-        "items": [
-          {
-            "name": "Press Militar Unilat de Pie con Mancuerna/KTB",
-            "subOrder": 1,
-            "sets": 3,
-            "reps": "10",
-            "isSupersetStart": true,
-            "videoUrl": "https://www.youtube.com/shorts/vIK0qkXP_f0",
-            "imageUrl": "https://i.ytimg.com/vi/vIK0qkXP_f0/mqdefault.jpg",
-            "notes": "Mantén 3 repeticiones en recámara, sin fallo ni técnicas intensivas. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa."
-          },
-          {
-            "name": "Floor Press con Mancuernas",
-            "subOrder": 2,
-            "sets": 3,
-            "reps": "10",
-            "rest": "90s",
-            "videoUrl": "https://www.youtube.com/shorts/Iu02N3s7zgQ",
-            "imageUrl": "https://i.ytimg.com/vi/Iu02N3s7zgQ/mqdefault.jpg",
-            "notes": "Mantén 3 repeticiones en recámara, sin fallo ni técnicas intensivas. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa."
-          }
-        ],
-        "notes": "Completa los ejercicios con el mismo material y zona de mancuernas. No reserves estaciones distintas. Descansa 90 s al acabar cada vuelta.",
-        "videoUrl": "https://www.youtube.com/shorts/vIK0qkXP_f0",
-        "imageUrl": "https://i.ytimg.com/vi/vIK0qkXP_f0/mqdefault.jpg"
-      },
-      {
-        "order": 5,
-        "name": "Remo Contralat Unilat con Mancuerna",
-        "isSuperset": true,
-        "items": [
-          {
-            "name": "Remo Contralat Unilat con Mancuerna",
-            "subOrder": 1,
-            "sets": 3,
-            "reps": "10",
-            "isSupersetStart": true,
-            "videoUrl": "https://youtube.com/shorts/O7PAUd4ZMB4",
-            "imageUrl": "https://i.ytimg.com/vi/O7PAUd4ZMB4/mqdefault.jpg",
-            "notes": "Mantén 3 repeticiones en recámara, sin fallo ni técnicas intensivas. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa."
-          },
-          {
-            "name": "Curl Martillo con Mancuernas",
-            "subOrder": 2,
-            "sets": 3,
-            "reps": "10",
-            "rest": "90s",
-            "videoUrl": "https://youtu.be/fcFsPoJY9lg",
-            "imageUrl": "https://i.ytimg.com/vi/fcFsPoJY9lg/mqdefault.jpg",
-            "notes": "Mantén 3 repeticiones en recámara, sin fallo ni técnicas intensivas. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa."
-          }
-        ],
-        "notes": "Completa los ejercicios con el mismo material y zona de mancuernas. No reserves estaciones distintas. Descansa 90 s al acabar cada vuelta.",
-        "videoUrl": "https://youtube.com/shorts/O7PAUd4ZMB4",
-        "imageUrl": "https://i.ytimg.com/vi/O7PAUd4ZMB4/mqdefault.jpg"
-      },
-      {
-        "order": 6,
-        "name": "Press Cerrado en Banco Inclinado con Mancuernas",
-        "isSuperset": true,
-        "items": [
-          {
-            "name": "Press Cerrado en Banco Inclinado con Mancuernas",
-            "subOrder": 1,
-            "sets": 2,
+            "name": "Aperturas en Banco con Mancuernas",
+            "sets": 4,
             "reps": "12",
-            "isSupersetStart": true,
-            "videoUrl": "https://youtu.be/tdh7LSxUj1s",
-            "imageUrl": "https://i.ytimg.com/vi/tdh7LSxUj1s/mqdefault.jpg",
-            "notes": "Mantén 3 repeticiones en recámara, sin fallo ni técnicas intensivas. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa."
-          },
-          {
-            "name": "Extensión Tríceps Trasnuca Unilateral con Mancuerna",
-            "subOrder": 2,
-            "sets": 2,
-            "reps": "15",
-            "rest": "90s",
-            "videoUrl": "https://youtu.be/jGTquNttoRU",
-            "imageUrl": "https://i.ytimg.com/vi/jGTquNttoRU/mqdefault.jpg",
-            "notes": "Mantén 3 repeticiones en recámara, sin fallo ni técnicas intensivas. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa."
-          }
-        ],
-        "notes": "Completa los ejercicios con el mismo material y zona de mancuernas. No reserves estaciones distintas. Descansa 90 s al acabar cada vuelta.",
-        "videoUrl": "https://youtu.be/tdh7LSxUj1s",
-        "imageUrl": "https://i.ytimg.com/vi/tdh7LSxUj1s/mqdefault.jpg"
-      }
-    ]
-  },
-  "dia2": {
-    "name": "Torso Completo (PULL)",
-    "exercises": [
-      {
-        "order": 1,
-        "name": "Movilidad - Cintura Escapular",
-        "isWarmup": true,
-        "isSuperset": true,
-        "items": [
-          {
-            "name": "Movilidad - Cintura Escapular",
+            "notes": "RIR 2. Comparte banco plano y mancuernas con el martillo.",
+            "videoUrl": "https://www.youtube.com/watch?v=dfmq1UOuUXo",
+            "imageUrl": "https://i.ytimg.com/vi/dfmq1UOuUXo/mqdefault.jpg",
             "subOrder": 1,
-            "sets": 2,
-            "reps": "10",
-            "isSupersetStart": true,
-            "videoUrl": "https://youtu.be/qFt3RmTDmXI",
-            "imageUrl": "https://i.ytimg.com/vi/qFt3RmTDmXI/mqdefault.jpg",
-            "notes": "Calentamiento ligero sin fatiga. Estabilizando el tronco con mucho control motor.",
-            "isWarmup": true
+            "isSupersetStart": true
           },
           {
-            "name": "Movilidad - Activación de Escápulas",
-            "subOrder": 2,
-            "sets": 2,
+            "name": "Curl Martillo Alterno Sentado con Mancuernas",
+            "sets": 4,
             "reps": "10",
-            "rest": "90s",
-            "videoUrl": "https://youtu.be/6Kj_rg_7tYQ",
-            "imageUrl": "https://i.ytimg.com/vi/6Kj_rg_7tYQ/mqdefault.jpg",
-            "notes": "Calentamiento ligero sin fatiga. Buscar control motor.",
-            "isWarmup": true
+            "rest": "120s",
+            "notes": "Diez repeticiones con cada brazo; sin balanceo.",
+            "videoUrl": "https://www.youtube.com/shorts/1cRT5C0klJc",
+            "imageUrl": "https://i.ytimg.com/vi/1cRT5C0klJc/mqdefault.jpg",
+            "subOrder": 2
           }
         ],
-        "notes": "Completa los ejercicios con el mismo material y zona de mancuernas. No reserves estaciones distintas. Descansa 90 s al acabar cada vuelta.",
-        "videoUrl": "https://youtu.be/qFt3RmTDmXI",
-        "imageUrl": "https://i.ytimg.com/vi/qFt3RmTDmXI/mqdefault.jpg"
+        "videoUrl": "https://www.youtube.com/watch?v=dfmq1UOuUXo",
+        "imageUrl": "https://i.ytimg.com/vi/dfmq1UOuUXo/mqdefault.jpg",
+        "notes": "Dos ejercicios seguidos, 15–20 segundos para colocarte; 120 segundos tras la vuelta para conservar rendimiento con 4 rondas.",
+        "order": 3
       },
       {
-        "order": 2,
-        "name": "Jalón al Pecho Neutro en Polea",
-        "sets": 3,
-        "reps": "6, 10, 10",
-        "rest": "90s",
-        "notes": "Mantén 3 repeticiones en recámara, sin fallo ni técnicas intensivas. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa.",
-        "videoUrl": "https://youtu.be/5YzMH2KkMHc",
-        "imageUrl": "https://i.ytimg.com/vi/5YzMH2KkMHc/mqdefault.jpg"
-      },
-      {
-        "order": 3,
-        "name": "Press Militar en Máquina",
-        "sets": 3,
-        "reps": "8, 12, 12",
-        "rest": "90s",
-        "notes": "Ajusta el asiento y mantén la espalda apoyada. Empuja por encima de la cabeza con control, sin compensar arqueando la zona lumbar. Primeras series con 3 repeticiones en recámara. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa. Última serie DROPSET: completa el objetivo, reduce la carga aproximadamente un 20-25% y continúa con repeticiones controladas, sin pausa y sin llegar al fallo técnico. Una sola bajada. ",
-        "videoUrl": "https://www.youtube.com/shorts/48CmkF61E7M",
-        "imageUrl": "https://i.ytimg.com/vi/48CmkF61E7M/mqdefault.jpg",
-        "setTechniques": {
-          "3": "DROPSET"
-        }
-      },
-      {
-        "order": 4,
-        "name": "Remo Unilat con Mancuerna/KTB (Explicado)",
-        "isSuperset": true,
-        "items": [
-          {
-            "name": "Remo Unilat con Mancuerna/KTB (Explicado)",
-            "subOrder": 1,
-            "sets": 3,
-            "reps": "10",
-            "isSupersetStart": true,
-            "videoUrl": "https://youtu.be/uH9Hg4nWOG8",
-            "imageUrl": "https://i.ytimg.com/vi/uH9Hg4nWOG8/mqdefault.jpg",
-            "notes": "Mantén 3 repeticiones en recámara, sin fallo ni técnicas intensivas. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa."
-          },
-          {
-            "name": "Pájaros con Mancuernas",
-            "subOrder": 2,
-            "sets": 3,
-            "reps": "10",
-            "rest": "90s",
-            "videoUrl": "https://youtu.be/EMrOS6P90lM",
-            "imageUrl": "https://i.ytimg.com/vi/EMrOS6P90lM/mqdefault.jpg",
-            "notes": "Mantén 3 repeticiones en recámara, sin fallo ni técnicas intensivas. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa."
-          }
-        ],
-        "notes": "Completa los ejercicios con el mismo material y zona de mancuernas. No reserves estaciones distintas. Descansa 90 s al acabar cada vuelta.",
-        "videoUrl": "https://youtu.be/uH9Hg4nWOG8",
-        "imageUrl": "https://i.ytimg.com/vi/uH9Hg4nWOG8/mqdefault.jpg"
-      },
-      {
-        "order": 5,
         "name": "Press Banca con Mancuernas",
         "isSuperset": true,
         "items": [
           {
             "name": "Press Banca con Mancuernas",
-            "subOrder": 1,
-            "sets": 3,
+            "sets": 4,
             "reps": "10",
-            "isSupersetStart": true,
+            "notes": "RIR 2. Banco plano; después inclina el mismo banco para el curl.",
             "videoUrl": "https://youtu.be/hXCJC2Apcdg",
             "imageUrl": "https://i.ytimg.com/vi/hXCJC2Apcdg/mqdefault.jpg",
-            "notes": "Mantén 3 repeticiones en recámara, sin fallo ni técnicas intensivas. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa."
+            "subOrder": 1,
+            "isSupersetStart": true
           },
           {
-            "name": "Flexiones con Rodillas",
-            "subOrder": 2,
-            "sets": 3,
-            "reps": "15",
-            "rest": "90s",
-            "videoUrl": "https://www.youtube.com/shorts/bmKPWM_b85Y",
-            "imageUrl": "https://i.ytimg.com/vi/bmKPWM_b85Y/mqdefault.jpg",
-            "notes": "Mantén 3 repeticiones en recámara, sin fallo ni técnicas intensivas. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa."
+            "name": "Curl Araña con Mancuernas",
+            "sets": 4,
+            "reps": "12",
+            "rest": "120s",
+            "notes": "Serie convencional. Termina con margen, sin hacer series extra ni reducir la carga al final.",
+            "videoUrl": "https://www.youtube.com/shorts/vll2f1bqDlA",
+            "imageUrl": "https://i.ytimg.com/vi/vll2f1bqDlA/mqdefault.jpg",
+            "subOrder": 2
           }
         ],
-        "notes": "Completa los ejercicios con el mismo material y zona de mancuernas. No reserves estaciones distintas. Descansa 90 s al acabar cada vuelta.",
         "videoUrl": "https://youtu.be/hXCJC2Apcdg",
-        "imageUrl": "https://i.ytimg.com/vi/hXCJC2Apcdg/mqdefault.jpg"
+        "imageUrl": "https://i.ytimg.com/vi/hXCJC2Apcdg/mqdefault.jpg",
+        "notes": "Dos ejercicios seguidos, 15–20 segundos para colocarte; 120 segundos tras la vuelta para conservar rendimiento con 4 rondas.",
+        "order": 4
+      }
+    ]
+  },
+  "dia2": {
+    "name": "Pierna completa",
+    "exercises": [
+      {
+        "order": 1,
+        "name": "Sentadilla Goblet con Mancuerna/KTB (ExPLICADO)",
+        "isWarmup": true,
+        "sets": 2,
+        "reps": "10",
+        "rest": "45s",
+        "notes": "Calentamiento de pre-fatiga ligera: carga baja, sin fallo y con al menos 4 repeticiones en recámara. Completa ambos lados si es unilateral. Después realiza las aproximaciones del básico; no sustituyen estas 2 series.",
+        "videoUrl": "https://www.youtube.com/shorts/tNu9bm3geqY",
+        "imageUrl": "https://i.ytimg.com/vi/tNu9bm3geqY/mqdefault.jpg"
       },
       {
-        "order": 6,
-        "name": "Curl con Barra Z",
+        "name": "Sentadilla Trasera con Barra Talones Elevados",
+        "sets": 4,
+        "reps": "12, 10, 8, 6",
+        "rest": "180s",
+        "notes": "Haz 12, 10, 8 y 6 repeticiones en ese orden. Eleva los talones con una base estable. No aumentes el peso si pierdes control. Separa esta sesión del fútbol.",
+        "videoUrl": "https://youtube.com/shorts/FYuU4CAAT1I",
+        "imageUrl": "https://i.ytimg.com/vi/FYuU4CAAT1I/mqdefault.jpg",
+        "order": 2
+      },
+      {
+        "name": "Peso Muerto Rumano con Mancuernas/KTB",
+        "sets": 3,
+        "reps": "10",
+        "rest": "120s",
+        "notes": "Espalda recta en todo momento RIR 2, descenso controlado; sin técnicas intensivas.",
+        "videoUrl": "https://www.youtube.com/shorts/SMll4DOYvEs",
+        "imageUrl": "https://i.ytimg.com/vi/SMll4DOYvEs/mqdefault.jpg",
+        "order": 3
+      },
+      {
+        "name": "Sentadilla Goblet con Mancuerna/KTB y Pies Elevados",
         "isSuperset": true,
         "items": [
           {
-            "name": "Curl con Barra Z",
-            "subOrder": 1,
-            "sets": 2,
+            "name": "Sentadilla Goblet con Mancuerna/KTB y Pies Elevados",
+            "sets": 3,
             "reps": "12",
-            "isSupersetStart": true,
-            "videoUrl": "https://youtu.be/4gYLTjNaTmw",
-            "imageUrl": "https://i.ytimg.com/vi/4gYLTjNaTmw/mqdefault.jpg",
-            "notes": "Mantén 3 repeticiones en recámara, sin fallo ni técnicas intensivas. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa."
+            "notes": "Serie convencional. Termina con margen, sin hacer series extra ni reducir la carga al final.",
+            "videoUrl": "https://youtu.be/E2n7V0o8B5A",
+            "imageUrl": "https://i.ytimg.com/vi/E2n7V0o8B5A/mqdefault.jpg",
+            "subOrder": 1,
+            "isSupersetStart": true
           },
           {
-            "name": "Elevaciones Laterales con Mancuernas",
-            "subOrder": 2,
+            "name": "Curl Femoral desde Puente (Con Sliders / Toalla)",
+            "sets": 3,
+            "reps": "12",
+            "rest": "90s",
+            "notes": "Zona de suelo cercana. Sliders o toalla sobre superficie que deslice; extensión solo mientras mantienes control de cadera.",
+            "videoUrl": "https://www.youtube.com/watch?v=HI3Bb1SAru8",
+            "imageUrl": "https://i.ytimg.com/vi/HI3Bb1SAru8/mqdefault.jpg",
+            "subOrder": 2
+          }
+        ],
+        "videoUrl": "https://youtu.be/E2n7V0o8B5A",
+        "imageUrl": "https://i.ytimg.com/vi/E2n7V0o8B5A/mqdefault.jpg",
+        "notes": "Dos ejercicios seguidos; transición de 15 segundos para colocarte, sin buscar velocidad. Descansa 90 segundos tras el segundo.",
+        "order": 4
+      },
+      {
+        "name": "Abducción de Glúteo Unilat en el Suelo",
+        "isSuperset": true,
+        "items": [
+          {
+            "name": "Abducción de Glúteo Unilat en el Suelo",
+            "sets": 2,
+            "reps": "15",
+            "notes": "Completa ambos lados. RIR 2.",
+            "videoUrl": "https://youtu.be/TY5nZehvOhU?si=c3yMrpjxVKgMh7jG",
+            "imageUrl": "https://i.ytimg.com/vi/TY5nZehvOhU/mqdefault.jpg",
+            "subOrder": 1,
+            "isSupersetStart": true
+          },
+          {
+            "name": "Crunch - Normal",
             "sets": 2,
             "reps": "15",
             "rest": "90s",
-            "videoUrl": "https://youtu.be/rhmW_fhB4cs",
-            "imageUrl": "https://i.ytimg.com/vi/rhmW_fhB4cs/mqdefault.jpg",
-            "notes": "Mantén 3 repeticiones en recámara, sin fallo ni técnicas intensivas. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa."
+            "notes": "Mantén la Lumbar pegada al suelo Sin tirar del cuello.",
+            "videoUrl": "https://youtu.be/wNqGgCjBVaE",
+            "imageUrl": "https://i.ytimg.com/vi/wNqGgCjBVaE/mqdefault.jpg",
+            "subOrder": 2
           }
         ],
-        "notes": "Completa los ejercicios con el mismo material y zona de mancuernas. No reserves estaciones distintas. Descansa 90 s al acabar cada vuelta.",
-        "videoUrl": "https://youtu.be/4gYLTjNaTmw",
-        "imageUrl": "https://i.ytimg.com/vi/4gYLTjNaTmw/mqdefault.jpg"
+        "videoUrl": "https://youtu.be/TY5nZehvOhU?si=c3yMrpjxVKgMh7jG",
+        "imageUrl": "https://i.ytimg.com/vi/TY5nZehvOhU/mqdefault.jpg",
+        "notes": "Dos ejercicios seguidos; transición de 15 segundos para colocarte, sin buscar velocidad. Descansa 90 segundos tras el segundo.",
+        "order": 5
       }
     ]
   },
   "dia3": {
-    "name": "Pierna Completa",
+    "name": "Espalda + tríceps",
     "exercises": [
       {
         "order": 1,
-        "name": "Aducción de Piernas en Máquina",
+        "name": "Pull Over en Polea Alta",
         "isWarmup": true,
+        "sets": 2,
+        "reps": "10",
+        "rest": "45s",
+        "notes": "Calentamiento de pre-fatiga ligera: carga baja, sin fallo y con al menos 4 repeticiones en recámara. Completa ambos lados si es unilateral. Después realiza las aproximaciones del básico; no sustituyen estas 2 series.",
+        "videoUrl": "https://www.youtube.com/shorts/zWGbrVxoUpk",
+        "imageUrl": "https://i.ytimg.com/vi/zWGbrVxoUpk/mqdefault.jpg"
+      },
+      {
+        "name": "Jalón al Pecho Neutro en Polea",
+        "sets": 4,
+        "reps": "8",
+        "rest": "150s",
+        "notes": "Aprovecha la misma polea del calentamiento. Mantén el torso estable y controla la subida.",
+        "videoUrl": "https://youtu.be/5YzMH2KkMHc",
+        "imageUrl": "https://i.ytimg.com/vi/5YzMH2KkMHc/mqdefault.jpg",
+        "order": 2
+      },
+      {
+        "name": "Remo Seal con Mancuernas",
         "isSuperset": true,
         "items": [
           {
-            "name": "Aducción de Piernas en Máquina",
+            "name": "Remo Seal con Mancuernas",
+            "sets": 4,
+            "reps": "10",
+            "notes": "Pecho apoyado en el banco inclinado. Usa el mismo banco para el siguiente ejercicio.",
+            "videoUrl": "https://www.youtube.com/shorts/6tLfn99dO8o",
+            "imageUrl": "https://i.ytimg.com/vi/6tLfn99dO8o/mqdefault.jpg",
             "subOrder": 1,
-            "sets": 2,
+            "isSupersetStart": true
+          },
+          {
+            "name": "Press Francés con Mancuernas en Banco Inclinado",
+            "sets": 4,
             "reps": "12",
-            "isSupersetStart": true,
-            "videoUrl": "https://www.youtube.com/shorts/7TPklhKZRrc",
-            "imageUrl": "https://i.ytimg.com/vi/7TPklhKZRrc/mqdefault.jpg",
-            "notes": "Calentamiento ligero sin fatiga. ",
-            "isWarmup": true
+            "rest": "120s",
+            "notes": "Mantén el banco inclinado y ajusta la carga a los tríceps. No fuerces el recorrido.",
+            "videoUrl": "https://youtu.be/L__Q6Jl9Ics",
+            "imageUrl": "https://i.ytimg.com/vi/L__Q6Jl9Ics/mqdefault.jpg",
+            "subOrder": 2
           }
         ],
-        "notes": "Calentamiento específico, sin fatiga.",
-        "videoUrl": "https://www.youtube.com/shorts/7TPklhKZRrc",
-        "imageUrl": "https://i.ytimg.com/vi/7TPklhKZRrc/mqdefault.jpg"
+        "videoUrl": "https://www.youtube.com/shorts/6tLfn99dO8o",
+        "imageUrl": "https://i.ytimg.com/vi/6tLfn99dO8o/mqdefault.jpg",
+        "notes": "Dos ejercicios seguidos, 15–20 segundos para colocarte; 120 segundos tras la vuelta para conservar rendimiento con 4 rondas.",
+        "order": 3
       },
       {
-        "order": 2,
-        "name": "Hip Thrust en Máquina",
-        "sets": 4,
-        "reps": "6, 6, 12, 12",
-        "rest": "120s",
-        "notes": "Ajusta el apoyo y el cinturón o rodillo de la máquina sobre la cadera. Eleva la cadera con control, contrae el glúteo arriba sin arquear la zona lumbar y baja sin rebotes. Mantén 3 repeticiones en recámara, sin fallo ni técnicas intensivas. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa. Deja margen, no progreses si la pierna está fatigada por el fútbol; separa este día de las 48 h previas al partido.",
-        "videoUrl": "https://www.youtube.com/watch?v=BhoKmsSZNGM",
-        "imageUrl": "https://i.ytimg.com/vi/BhoKmsSZNGM/mqdefault.jpg"
-      },
-      {
-        "order": 3,
-        "name": "Sentadilla Trasera con Barra Talones Elevados",
-        "sets": 3,
-        "reps": "8, 12, 12",
-        "rest": "120s",
-        "notes": "Coloca una cuña estable bajo los talones, mantén el apoyo completo y baja con control. Si no puedes preparar el rack, utiliza la prensa de alternativa. Descansa 120 s. Usa seguros y una carga que puedas controlar. Última serie DROPSET: completa el objetivo, reduce la carga aproximadamente un 20-25% y continúa con repeticiones controladas, sin pausa y sin llegar al fallo técnico. Una sola bajada. Hazlo con los seguros del rack colocados y ajusta la barra de forma segura; si no puedes hacerlo con seguridad, usa la prensa de alternativa.",
-        "videoUrl": "https://youtube.com/shorts/FYuU4CAAT1I",
-        "imageUrl": "https://i.ytimg.com/vi/FYuU4CAAT1I/mqdefault.jpg",
-        "categories": [
-          "OPENBOX"
+        "name": "Remo Dante en Polea",
+        "isSuperset": true,
+        "items": [
+          {
+            "name": "Remo Dante en Polea",
+            "sets": 4,
+            "reps": "12",
+            "notes": "RIR 2. Usa la misma polea alta que para tríceps, cambiando agarre.",
+            "videoUrl": "https://youtube.com/shorts/11xkWdyYWus",
+            "imageUrl": "https://i.ytimg.com/vi/11xkWdyYWus/mqdefault.jpg",
+            "subOrder": 1,
+            "isSupersetStart": true
+          },
+          {
+            "name": "Extensión de Tríceps en Polea con Barra",
+            "sets": 4,
+            "reps": "12",
+            "rest": "120s",
+            "notes": "Serie convencional. Termina con margen, sin hacer series extra ni reducir la carga al final.",
+            "videoUrl": "https://www.youtube.com/watch?v=mcae9hNQn50",
+            "imageUrl": "https://i.ytimg.com/vi/mcae9hNQn50/mqdefault.jpg",
+            "subOrder": 2
+          }
         ],
-        "setTechniques": {
-          "3": "DROPSET"
-        }
-      },
-      {
-        "order": 4,
-        "name": "Zancada Trasera Alterna con Mancuernas/KTB",
-        "sets": 3,
-        "reps": "8",
-        "rest": "90s",
-        "notes": "Mantén 3 repeticiones en recámara, sin fallo ni técnicas intensivas. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa. Deja margen, no progreses si la pierna está fatigada por el fútbol; separa este día de las 48 h previas al partido.",
-        "videoUrl": "https://www.youtube.com/watch?v=Kzv73cEkTq4",
-        "imageUrl": "https://i.ytimg.com/vi/Kzv73cEkTq4/mqdefault.jpg"
-      },
-      {
-        "order": 5,
-        "name": "Curl Femoral Sentado en Máquina",
-        "sets": 3,
-        "reps": "12",
-        "rest": "60s",
-        "notes": "Mantén 3 repeticiones en recámara, sin fallo ni técnicas intensivas. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa. Deja margen, no progreses si la pierna está fatigada por el fútbol; separa este día de las 48 h previas al partido.",
-        "videoUrl": "https://www.youtube.com/shorts/2fXW4I08ov4",
-        "imageUrl": "https://i.ytimg.com/vi/2fXW4I08ov4/mqdefault.jpg"
-      },
-      {
-        "order": 6,
-        "name": "Extensión de Cuádriceps en Máquina",
-        "videoUrl": "https://www.youtube.com/watch?v=k1Nn0cJOMng",
-        "imageUrl": "https://i.ytimg.com/vi/k1Nn0cJOMng/mqdefault.jpg",
-        "categories": [
-          "GYM"
-        ],
-        "sets": 3,
-        "reps": "12",
-        "rest": "60s",
-        "notes": "Extiende con control, sin impulso y con recorrido cómodo. Mantén margen en estas tres series finales."
+        "videoUrl": "https://youtube.com/shorts/11xkWdyYWus",
+        "imageUrl": "https://i.ytimg.com/vi/11xkWdyYWus/mqdefault.jpg",
+        "notes": "Dos ejercicios seguidos, 15–20 segundos para colocarte; 120 segundos tras la vuelta para conservar rendimiento con 4 rondas.",
+        "order": 4
       }
     ]
   },
   "dia4": {
-    "name": "Torso Accesorios",
+    "name": "Hombros + abdomen",
     "exercises": [
       {
         "order": 1,
-        "name": "Extensión Tríceps Trasnuca con Mancuernas/Kettlebell",
+        "name": "Press Militar Unilat de Pie con Mancuerna/KTB",
         "isWarmup": true,
-        "isSuperset": true,
-        "items": [
-          {
-            "name": "Extensión Tríceps Trasnuca con Mancuernas/Kettlebell",
-            "subOrder": 1,
-            "sets": 2,
-            "reps": "12",
-            "isSupersetStart": true,
-            "videoUrl": "https://youtu.be/1MgU2PO4_rI",
-            "imageUrl": "https://i.ytimg.com/vi/1MgU2PO4_rI/mqdefault.jpg",
-            "notes": "Calentamiento ligero sin fatiga. ",
-            "isWarmup": true
-          },
-          {
-            "name": "Curl con Mancuernas Sentado en Banco Inclinado",
-            "subOrder": 2,
-            "sets": 2,
-            "reps": "12",
-            "rest": "90s",
-            "videoUrl": "https://youtu.be/S32a3nYiWko",
-            "imageUrl": "https://i.ytimg.com/vi/S32a3nYiWko/mqdefault.jpg",
-            "notes": "Calentamiento ligero sin fatiga. ",
-            "isWarmup": true
-          }
-        ],
-        "notes": "Completa los ejercicios con el mismo material y zona de mancuernas. No reserves estaciones distintas. Descansa 90 s al acabar cada vuelta.",
-        "videoUrl": "https://youtu.be/1MgU2PO4_rI",
-        "imageUrl": "https://i.ytimg.com/vi/1MgU2PO4_rI/mqdefault.jpg"
+        "sets": 2,
+        "reps": "10",
+        "rest": "45s",
+        "notes": "Calentamiento de pre-fatiga ligera: carga baja, sin fallo y con al menos 4 repeticiones en recámara. Completa ambos lados si es unilateral. Después realiza las aproximaciones del básico; no sustituyen estas 2 series.",
+        "videoUrl": "https://www.youtube.com/shorts/vIK0qkXP_f0",
+        "imageUrl": "https://i.ytimg.com/vi/vIK0qkXP_f0/mqdefault.jpg"
       },
       {
-        "order": 2,
-        "name": "Press Militar Sentado con Mancuernas",
-        "sets": 3,
-        "reps": "16",
-        "rest": "120s",
-        "notes": "Mantén 3 repeticiones en recámara, sin fallo ni técnicas intensivas. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa.",
-        "videoUrl": "https://www.youtube.com/watch?v=_IMpMCr87Cg",
-        "imageUrl": "https://i.ytimg.com/vi/_IMpMCr87Cg/mqdefault.jpg"
-      },
-      {
-        "order": 3,
-        "name": "Remo en Máquina T Agarre Abierto",
-        "sets": 3,
+        "name": "Press Militar en Máquina",
+        "sets": 5,
         "reps": "8",
-        "rest": "90s",
-        "notes": "Primeras series con 3 repeticiones en recámara. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa. Última serie DROPSET: completa el objetivo, reduce la carga aproximadamente un 20-25% y continúa con repeticiones controladas, sin pausa y sin llegar al fallo técnico. Una sola bajada. ",
-        "videoUrl": "https://youtube.com/shorts/_XOaMY5NumY",
-        "imageUrl": "https://i.ytimg.com/vi/_XOaMY5NumY/mqdefault.jpg",
-        "setTechniques": {
-          "3": "DROPSET"
-        }
+        "rest": "150s",
+        "notes": "Ajusta el asiento y mantén la espalda apoyada. Empuja por encima de la cabeza con control, sin compensar arqueando la zona lumbar. RIR 2; asiento y recorrido constantes. No usar rest-pause en este básico.",
+        "videoUrl": "https://www.youtube.com/shorts/48CmkF61E7M",
+        "imageUrl": "https://i.ytimg.com/vi/48CmkF61E7M/mqdefault.jpg",
+        "order": 2
       },
       {
-        "order": 4,
-        "name": "Press Inclinado con Mancuernas",
+        "name": "Pájaros con Mancuernas",
+        "sets": 3,
+        "reps": "12",
+        "rest": "75s",
+        "notes": "Eleva con control y sin tomar impulso. Si el hombro molesta, interrumpe el movimiento.",
+        "videoUrl": "https://youtu.be/EMrOS6P90lM",
+        "imageUrl": "https://i.ytimg.com/vi/EMrOS6P90lM/mqdefault.jpg",
+        "order": 3
+      },
+      {
+        "name": "Elevaciones Laterales en Polea",
         "isSuperset": true,
         "items": [
           {
-            "name": "Press Inclinado con Mancuernas",
-            "subOrder": 1,
+            "name": "Elevaciones Laterales en Polea",
             "sets": 3,
-            "reps": "10",
-            "isSupersetStart": true,
-            "videoUrl": "https://youtu.be/ZE4M73kXB5A",
-            "imageUrl": "https://i.ytimg.com/vi/ZE4M73kXB5A/mqdefault.jpg",
-            "notes": "Mantén 3 repeticiones en recámara, sin fallo ni técnicas intensivas. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa."
+            "reps": "15",
+            "notes": "Serie convencional. Termina con margen, sin hacer series extra ni reducir la carga al final.",
+            "videoUrl": "https://youtu.be/UxII1sPTa9U",
+            "imageUrl": "https://i.ytimg.com/vi/UxII1sPTa9U/mqdefault.jpg",
+            "subOrder": 1,
+            "isSupersetStart": true
           },
           {
-            "name": "Remo Inclinado con Mancuernas/KTB (ExPLICADO)",
-            "subOrder": 2,
+            "name": "Remo Diagonal Unilat en Polea Alta",
             "sets": 3,
-            "reps": "10",
+            "reps": "12",
             "rest": "90s",
-            "videoUrl": "https://www.youtube.com/shorts/NMlvYALcyBc",
-            "imageUrl": "https://i.ytimg.com/vi/NMlvYALcyBc/mqdefault.jpg",
-            "notes": "Mantén 3 repeticiones en recámara, sin fallo ni técnicas intensivas. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa."
+            "notes": "Completa ambos lados, codo abierto con control para espalda alta/deltoides posterior. Misma estación de polea, sin ocupar dos máquinas.",
+            "videoUrl": "https://youtube.com/shorts/ikKQhcynKmg",
+            "imageUrl": "https://i.ytimg.com/vi/ikKQhcynKmg/mqdefault.jpg",
+            "subOrder": 2
           }
         ],
-        "notes": "Completa los ejercicios con el mismo material y zona de mancuernas. No reserves estaciones distintas. Descansa 90 s al acabar cada vuelta.",
-        "videoUrl": "https://youtu.be/ZE4M73kXB5A",
-        "imageUrl": "https://i.ytimg.com/vi/ZE4M73kXB5A/mqdefault.jpg"
+        "videoUrl": "https://youtu.be/UxII1sPTa9U",
+        "imageUrl": "https://i.ytimg.com/vi/UxII1sPTa9U/mqdefault.jpg",
+        "notes": "Dos ejercicios seguidos; transición de 15 segundos para colocarte, sin buscar velocidad. Descansa 90 segundos tras el segundo.",
+        "order": 4
       },
       {
-        "order": 5,
-        "name": "Curl Araña con Mancuernas",
+        "name": "Crunch Abdominal Piernas Extendidas",
         "isSuperset": true,
         "items": [
           {
-            "name": "Curl Araña con Mancuernas",
-            "subOrder": 1,
+            "name": "Crunch Abdominal Piernas Extendidas",
             "sets": 3,
-            "reps": "10",
-            "isSupersetStart": true,
-            "videoUrl": "https://www.youtube.com/shorts/vll2f1bqDlA",
-            "imageUrl": "https://i.ytimg.com/vi/vll2f1bqDlA/mqdefault.jpg",
-            "notes": "Mantén 3 repeticiones en recámara, sin fallo ni técnicas intensivas. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa."
+            "reps": "15",
+            "notes": "Flexión abdominal controlada.",
+            "videoUrl": "https://youtu.be/TYNp3OsGKL0",
+            "imageUrl": "https://i.ytimg.com/vi/TYNp3OsGKL0/mqdefault.jpg",
+            "subOrder": 1,
+            "isSupersetStart": true
           },
           {
-            "name": "Press Francés con Mancuernas en Banco Inclinado",
-            "subOrder": 2,
+            "name": "Plancha - Lateral elevando Pierna",
             "sets": 3,
-            "reps": "10",
+            "reps": "20s",
             "rest": "90s",
-            "videoUrl": "https://youtu.be/L__Q6Jl9Ics",
-            "imageUrl": "https://i.ytimg.com/vi/L__Q6Jl9Ics/mqdefault.jpg",
-            "notes": "Mantén 3 repeticiones en recámara, sin fallo ni técnicas intensivas. Usa un recorrido cómodo; si provoca dolor en hombro o codo, detén ese ejercicio y comunica qué movimiento lo causa."
+            "notes": "Veinte segundos en cada lado; descansa tras completar ambos.",
+            "videoUrl": "https://youtu.be/-3PDE3ztwzU",
+            "imageUrl": "https://i.ytimg.com/vi/-3PDE3ztwzU/mqdefault.jpg",
+            "subOrder": 2
           }
         ],
-        "notes": "Completa los ejercicios con el mismo material y zona de mancuernas. No reserves estaciones distintas. Descansa 90 s al acabar cada vuelta.",
-        "videoUrl": "https://www.youtube.com/shorts/vll2f1bqDlA",
-        "imageUrl": "https://i.ytimg.com/vi/vll2f1bqDlA/mqdefault.jpg"
+        "videoUrl": "https://youtu.be/TYNp3OsGKL0",
+        "imageUrl": "https://i.ytimg.com/vi/TYNp3OsGKL0/mqdefault.jpg",
+        "notes": "Dos ejercicios seguidos; transición de 15 segundos para colocarte, sin buscar velocidad. Descansa 90 segundos tras el segundo.",
+        "order": 5
       }
     ]
   }
 };
 
 const exerciseAlternatives = {
-  "Press Banca en Máquina": [
+  "Flexiones con Peso Corporal": [
     {
-      "name": "Press Banca Inclinado en Multipower",
-      "videoUrl": "https://youtu.be/3GS7EjN7KSk",
-      "imageUrl": "https://i.ytimg.com/vi/3GS7EjN7KSk/mqdefault.jpg",
-      "notes": "Usa las mismas series, objetivos y descansos del ejercicio principal. Ajusta la carga para mantener el margen; no fuerces una alternativa dolorosa."
+      "name": "Flexiones con Rodillas",
+      "videoUrl": "https://www.youtube.com/shorts/bmKPWM_b85Y",
+      "imageUrl": "https://i.ytimg.com/vi/bmKPWM_b85Y/mqdefault.jpg",
+      "notes": "Solo si el principal está ocupado: conserva las series y objetivos, ajustando la carga al ejercicio alternativo. Completa ambos lados en unilaterales."
     }
   ],
-  "Remo Seal con Mancuernas": [
+  "Press Banca en Multipower": [
     {
-      "name": "Remo Gironda en Polea",
-      "videoUrl": "https://youtube.com/shorts/11xkWdyYWus",
-      "imageUrl": "https://i.ytimg.com/vi/11xkWdyYWus/mqdefault.jpg",
-      "notes": "Usa las mismas series, objetivos y descansos del ejercicio principal. Ajusta la carga para mantener el margen; no fuerces una alternativa dolorosa. Conserva también la última serie marcada DROPSET: una bajada del 20-25%, sin fallo técnico."
+      "name": "Press Banca con Barra",
+      "videoUrl": "https://youtu.be/PKpsrFS2uac",
+      "imageUrl": "https://i.ytimg.com/vi/PKpsrFS2uac/mqdefault.jpg",
+      "notes": "Solo si el principal está ocupado: conserva las series y objetivos, ajustando la carga al ejercicio alternativo. Completa ambos lados en unilaterales."
     }
   ],
-  "Jalón al Pecho Neutro en Polea": [
+  "Sentadilla Goblet con Mancuerna/KTB (ExPLICADO)": [
     {
-      "name": "Dominadas Asistidas en Máquina",
-      "videoUrl": "https://www.youtube.com/shorts/5OGBlINLP6w",
-      "imageUrl": "https://i.ytimg.com/vi/5OGBlINLP6w/mqdefault.jpg",
-      "notes": "Usa las mismas series, objetivos y descansos del ejercicio principal. Ajusta la carga para mantener el margen; no fuerces una alternativa dolorosa."
+      "name": "Sentadilla con Peso Corporal",
+      "videoUrl": "https://youtu.be/NWes6fd1Sxs",
+      "imageUrl": "https://i.ytimg.com/vi/NWes6fd1Sxs/mqdefault.jpg",
+      "notes": "Solo si el principal está ocupado: conserva las series y objetivos, ajustando la carga al ejercicio alternativo. Completa ambos lados en unilaterales."
     }
   ],
-  "Press Militar en Máquina": [
+  "Peso Muerto Rumano con Mancuernas/KTB": [
+    {
+      "name": "Peso Muerto Rumano con Barra",
+      "videoUrl": "https://youtu.be/R7FKam5GyNw",
+      "imageUrl": "https://i.ytimg.com/vi/R7FKam5GyNw/mqdefault.jpg",
+      "notes": "Baja lo que te permita tu movilidad de cadera (Espalda completamente recta). Solo si el principal está ocupado: conserva las series y objetivos, ajustando la carga al ejercicio alternativo. Completa ambos lados en unilaterales."
+    }
+  ],
+  "Pull Over en Polea Alta": [
+    {
+      "name": "Pull Over Unilateral en Polea Alta",
+      "videoUrl": "https://www.youtube.com/watch?v=6pNhinjtZvs",
+      "imageUrl": "https://i.ytimg.com/vi/6pNhinjtZvs/mqdefault.jpg",
+      "notes": "Mantén el tronco estable y el codo ligeramente flexionado. Lleva el brazo hacia la cadera sin balancearte y controla la vuelta. Completa las repeticiones con cada brazo. Solo si el principal está ocupado: conserva las series y objetivos, ajustando la carga al ejercicio alternativo. Completa ambos lados en unilaterales."
+    }
+  ],
+  "Press Militar Unilat de Pie con Mancuerna/KTB": [
     {
       "name": "Press Militar Unilateral en Landmine",
       "videoUrl": "https://www.youtube.com/watch?v=p2OLvWOo9l0",
       "imageUrl": "https://i.ytimg.com/vi/p2OLvWOo9l0/mqdefault.jpg",
-      "notes": "Usa las mismas series, objetivos y descansos del ejercicio principal. Ajusta la carga para mantener el margen; no fuerces una alternativa dolorosa. Conserva también la última serie marcada DROPSET: una bajada del 20-25%, sin fallo técnico."
+      "notes": "Solo si el principal está ocupado: conserva las series y objetivos, ajustando la carga al ejercicio alternativo. Completa ambos lados en unilaterales."
     }
   ],
-  "Aducción de Piernas en Máquina": [
+  "Press Militar en Máquina": [
     {
-      "name": "Sentadilla Lateral",
-      "videoUrl": "https://youtu.be/RkmdE5WBOy4",
-      "imageUrl": "https://i.ytimg.com/vi/RkmdE5WBOy4/mqdefault.jpg",
-      "notes": "Usa las mismas series, objetivos y descansos del ejercicio principal. Ajusta la carga para mantener el margen; no fuerces una alternativa dolorosa."
-    }
-  ],
-  "Hip Thrust en Máquina": [
-    {
-      "name": "Hip Thrust con Barra (ExPLICADO)",
-      "videoUrl": "https://www.youtube.com/shorts/eIZUNV9Xj7Y",
-      "imageUrl": "https://i.ytimg.com/vi/eIZUNV9Xj7Y/mqdefault.jpg",
-      "notes": "Usa las mismas series, objetivos y descansos del ejercicio principal. Ajusta la carga para mantener el margen; no fuerces una alternativa dolorosa."
-    }
-  ],
-  "Zancada Trasera Alterna con Mancuernas/KTB": [
-    {
-      "name": "Zancada Unilateral en Multipower",
-      "videoUrl": "https://youtu.be/yfNWlh9rp6o",
-      "imageUrl": "https://i.ytimg.com/vi/yfNWlh9rp6o/mqdefault.jpg",
-      "notes": "Usa las mismas series, objetivos y descansos del ejercicio principal. Ajusta la carga para mantener el margen; no fuerces una alternativa dolorosa."
-    }
-  ],
-  "Curl Femoral Sentado en Máquina": [
-    {
-      "name": "Curl Femoral Tumbado en Máquina",
-      "videoUrl": "https://www.youtube.com/shorts/-VfGwgG23OM",
-      "imageUrl": "https://i.ytimg.com/vi/-VfGwgG23OM/mqdefault.jpg",
-      "notes": "Usa las mismas series, objetivos y descansos del ejercicio principal. Ajusta la carga para mantener el margen; no fuerces una alternativa dolorosa."
-    }
-  ],
-  "Press Militar Sentado con Mancuernas": [
-    {
-      "name": "Press Militar en Multipower",
-      "videoUrl": "https://www.youtube.com/watch?v=iATqshmFPnI",
-      "imageUrl": "https://i.ytimg.com/vi/iATqshmFPnI/mqdefault.jpg",
-      "notes": "Usa las mismas series, objetivos y descansos del ejercicio principal. Ajusta la carga para mantener el margen; no fuerces una alternativa dolorosa."
-    }
-  ],
-  "Remo en Máquina T Agarre Abierto": [
-    {
-      "name": "Remo Diagonal Unilat en Polea Alta",
-      "videoUrl": "https://youtube.com/shorts/ikKQhcynKmg",
-      "imageUrl": "https://i.ytimg.com/vi/ikKQhcynKmg/mqdefault.jpg",
-      "notes": "Usa las mismas series, objetivos y descansos del ejercicio principal. Ajusta la carga para mantener el margen; no fuerces una alternativa dolorosa. Conserva también la última serie marcada DROPSET: una bajada del 20-25%, sin fallo técnico."
+      "name": "Press Militar Sentado con Mancuernas",
+      "videoUrl": "https://www.youtube.com/watch?v=_IMpMCr87Cg",
+      "imageUrl": "https://i.ytimg.com/vi/_IMpMCr87Cg/mqdefault.jpg",
+      "notes": "Solo si el principal está ocupado: conserva las series y objetivos, ajustando la carga al ejercicio alternativo. Completa ambos lados en unilaterales."
     }
   ],
   "Sentadilla Trasera con Barra Talones Elevados": [
     {
       "name": "Prensa Inclinada en Máquina de Discos",
       "videoUrl": "https://www.youtube.com/shorts/je1QdJdvAN0",
-      "notes": "Mismas series y objetivos que la sentadilla; última serie DROPSET con una sola bajada de carga. Conserva también la última serie marcada DROPSET: una bajada del 20-25%, sin fallo técnico.",
       "imageUrl": "https://i.ytimg.com/vi/je1QdJdvAN0/mqdefault.jpg",
-      "categories": [
-        "GYM"
-      ]
+      "notes": "Si está ocupado, conserva series y repeticiones con una carga que te deje margen."
     }
   ],
-  "Extensión de Cuádriceps en Máquina": [
+  "Jalón al Pecho Neutro en Polea": [
     {
-      "name": "Sentadilla Goblet con Mancuerna/KTB (ExPLICADO)",
-      "videoUrl": "https://www.youtube.com/shorts/tNu9bm3geqY",
-      "notes": "Alternativa si la extensión está ocupada: 3 series de 12 repeticiones con carga moderada y control.",
-      "imageUrl": "https://i.ytimg.com/vi/tNu9bm3geqY/mqdefault.jpg",
-      "categories": [
-        "HOME"
-      ]
+      "name": "Dominadas Supinas",
+      "videoUrl": "https://www.youtube.com/shorts/0TwqeC7fH8Y",
+      "imageUrl": "https://i.ytimg.com/vi/0TwqeC7fH8Y/mqdefault.jpg",
+      "notes": "Si está ocupado, conserva series y repeticiones con una carga que te deje margen."
+    }
+  ],
+  "Pájaros con Mancuernas": [
+    {
+      "name": "Face Pull al Cuello en Polea Alta",
+      "videoUrl": "https://www.youtube.com/shorts/TaTjLum-_qI",
+      "imageUrl": "https://i.ytimg.com/vi/TaTjLum-_qI/mqdefault.jpg",
+      "notes": "Si está ocupado, conserva series y repeticiones con una carga que te deje margen."
     }
   ]
 };
