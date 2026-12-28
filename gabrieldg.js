@@ -80,16 +80,16 @@ const workoutData = {
         "order": 5
       },
       {
-        "name": "Bíceps — barra Z + martillo",
+        "name": "Bíceps — curl supino de pie + martillo",
         "isSuperset": true,
         "items": [
           {
-            "name": "Curl con Barra Z",
+            "name": "Curl con Mancuernas de Pie",
             "sets": 3,
             "reps": "10",
-            "videoUrl": "https://youtu.be/4gYLTjNaTmw",
-            "imageUrl": "https://i.ytimg.com/vi/4gYLTjNaTmw/mqdefault.jpg",
-            "notes": "",
+            "videoUrl": "https://youtu.be/8STuQuoDMR0",
+            "imageUrl": "https://i.ytimg.com/vi/8STuQuoDMR0/mqdefault.jpg",
+            "notes": "Palmas hacia delante y codos junto al cuerpo. Deja preparado el par para el martillo.",
             "subOrder": 1,
             "isSupersetStart": true
           },
@@ -109,8 +109,8 @@ const workoutData = {
         ],
         "rest": "90s",
         "notes": "Completa ambos ejercicios seguidos; descansa 90s al terminar cada vuelta. Mantén técnica y recorrido.",
-        "videoUrl": "https://youtu.be/4gYLTjNaTmw",
-        "imageUrl": "https://i.ytimg.com/vi/4gYLTjNaTmw/mqdefault.jpg",
+        "videoUrl": "https://youtu.be/8STuQuoDMR0",
+        "imageUrl": "https://i.ytimg.com/vi/8STuQuoDMR0/mqdefault.jpg",
         "order": 6
       }
     ]
@@ -170,13 +170,13 @@ const workoutData = {
       },
       {
         "order": 6,
-        "name": "Sit Up Abdominal con Disco",
+        "name": "Crunch - Normal",
         "sets": 3,
         "reps": "12",
         "rest": "60s",
-        "notes": "Progresión de carga solo si mantienes el control.",
-        "videoUrl": "https://www.youtube.com/shorts/GHLO76YCyHE",
-        "imageUrl": "https://i.ytimg.com/vi/GHLO76YCyHE/mqdefault.jpg"
+        "notes": "Eleva los hombros sin tirar del cuello y controla la bajada. Deja la esterilla para la plancha lateral.",
+        "videoUrl": "https://youtu.be/wNqGgCjBVaE",
+        "imageUrl": "https://i.ytimg.com/vi/wNqGgCjBVaE/mqdefault.jpg"
       },
       {
         "order": 7,
@@ -225,13 +225,13 @@ const workoutData = {
       },
       {
         "order": 4,
-        "name": "Remo Unilat Sentado en Polea Media",
+        "name": "Remo con Mancuerna Unilateral",
         "sets": 3,
         "reps": "10",
         "rest": "90s",
-        "notes": "Completa ambos lados antes del descanso.",
-        "videoUrl": "https://youtube.com/shorts/kjbRoWIl7eI",
-        "imageUrl": "https://i.ytimg.com/vi/kjbRoWIl7eI/mqdefault.jpg"
+        "notes": "Apoya la mano libre en el banco. Haz 10 por lado, sin girar el tronco. Descansa tras completar ambos lados.",
+        "videoUrl": "https://youtu.be/EPXL9QIasLM",
+        "imageUrl": "https://i.ytimg.com/vi/EPXL9QIasLM/mqdefault.jpg"
       },
       {
         "name": "Espalda alta + tríceps en polea",
@@ -350,12 +350,12 @@ const workoutData = {
         "isSuperset": true,
         "items": [
           {
-            "name": "Curl con Mancuernas Sentado en Banco Inclinado",
+            "name": "Curl Araña con Mancuernas",
             "sets": 3,
             "reps": "12",
-            "videoUrl": "https://youtu.be/S32a3nYiWko",
-            "imageUrl": "https://i.ytimg.com/vi/S32a3nYiWko/mqdefault.jpg",
-            "notes": "",
+            "videoUrl": "https://www.youtube.com/shorts/vll2f1bqDlA",
+            "imageUrl": "https://i.ytimg.com/vi/vll2f1bqDlA/mqdefault.jpg",
+            "notes": "Pecho apoyado en el banco inclinado y brazos colgando. Mantén los codos quietos. Usa el mismo banco para el tríceps.",
             "subOrder": 1,
             "isSupersetStart": true
           },
@@ -372,8 +372,8 @@ const workoutData = {
         ],
         "rest": "75s",
         "notes": "Completa ambos ejercicios seguidos; descansa 75s al terminar cada vuelta. Mantén técnica y recorrido.",
-        "videoUrl": "https://youtu.be/S32a3nYiWko",
-        "imageUrl": "https://i.ytimg.com/vi/S32a3nYiWko/mqdefault.jpg",
+        "videoUrl": "https://www.youtube.com/shorts/vll2f1bqDlA",
+        "imageUrl": "https://i.ytimg.com/vi/vll2f1bqDlA/mqdefault.jpg",
         "order": 7
       }
     ]
