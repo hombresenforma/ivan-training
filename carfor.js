@@ -1,6 +1,5 @@
-// Titulo: P4_3D_APTOR_HIIT_1
-// Notas: Estructura con pocos ejercicios y un HIIT 1:2 al final.
-// Adaptación Carles 18/12/2026: se conservan los dos extras opcionales de peso corporal; sentadilla con salto sustituida por goblet 3x15, conservando el trabajo sin saltos previo. Objetivos de rango normalizados al número superior (10). Series y estructura V1 conservadas. En flexiones y dominadas, 100 es el marcador de la plantilla para máximas repeticiones, no exigir 100; seguir las notas y el registro real.
+// Titulo: P4_3D_APTOR_HIIT_2
+// Notas: P4 V2: tres días de gimnasio y dos extras de peso corporal de 30 min opcionales. Dos accesorios en superserie antes del HIIT, intervalos 1:1 de 30 s fuerte y 30 s suave durante 6 vueltas. Torso: 4 series en los dos básicos de brazos. Sin saltos ni carrera, conserva el ritmo controlado y evita molestias lumbares o de pierna.
 
 const workoutData = {
   "dia1": {
@@ -12,7 +11,7 @@ const workoutData = {
         "sets": 2,
         "reps": "100",
         "rest": "120s",
-        "notes": "MÁXIMAS REPETICIONES (AL FALLO)",
+        "notes": "Haz el máximo de repeticiones limpias y detente en cuanto pierdas técnica. El 100 es el marcador de máximas repeticiones del programa.",
         "videoUrl": "https://www.youtube.com/shorts/jqnnetMI-4s",
         "imageUrl": "https://i.ytimg.com/vi/jqnnetMI-4s/mqdefault.jpg"
       },
@@ -76,38 +75,66 @@ const workoutData = {
       },
       {
         "order": 4,
-        "name": "HIIT 1:2",
+        "name": "Extensión de Cuádriceps en Máquina",
+        "isSuperset": true,
+        "items": [
+          {
+            "name": "Extensión de Cuádriceps en Máquina",
+            "subOrder": 1,
+            "sets": 3,
+            "reps": "12",
+            "isSupersetStart": true,
+            "videoUrl": "https://www.youtube.com/watch?v=k1Nn0cJOMng",
+            "imageUrl": "https://i.ytimg.com/vi/k1Nn0cJOMng/mqdefault.jpg"
+          },
+          {
+            "name": "Elevaciones Laterales con Mancuernas",
+            "subOrder": 2,
+            "sets": 3,
+            "reps": "12",
+            "rest": "90s",
+            "videoUrl": "https://youtu.be/rhmW_fhB4cs",
+            "imageUrl": "https://i.ytimg.com/vi/rhmW_fhB4cs/mqdefault.jpg"
+          }
+        ],
+        "notes": "",
+        "videoUrl": "https://www.youtube.com/watch?v=k1Nn0cJOMng",
+        "imageUrl": "https://i.ytimg.com/vi/k1Nn0cJOMng/mqdefault.jpg"
+      },
+      {
+        "order": 5,
+        "name": "HIIT 1:1",
         "isSuperset": true,
         "circuitDetails": {
-          "totalRounds": 2,
-          "restBetweenExercisesSeconds": 60,
-          "restBetweenRoundsSeconds": 60
+          "totalRounds": 6,
+          "restBetweenExercisesSeconds": 0,
+          "restBetweenRoundsSeconds": 0
         },
         "items": [
           {
-            "name": "CARDIO - Correr (Sprint)",
+            "name": "CARDIO - Bicicleta (Ritmo Fuerte)",
             "subOrder": 1,
             "sets": 1,
             "reps": "30s",
             "isCircuitItem": true,
-            "videoUrl": "https://youtu.be/KKvRtNn904g",
-            "imageUrl": "https://i.ytimg.com/vi/KKvRtNn904g/mqdefault.jpg",
-            "notes": "Puedes hacerlo al aire libre si lo prefieres."
+            "videoUrl": "https://www.youtube.com/watch?v=T4xdxoA4UzY",
+            "imageUrl": "https://i.ytimg.com/vi/T4xdxoA4UzY/mqdefault.jpg",
+            "notes": "Pedalea sentado, con esfuerzo alto y controlado."
           },
           {
-            "name": "CARDIO - Correr (Suave)",
+            "name": "CARDIO - Bicicleta (Ritmo Suave)",
             "subOrder": 2,
             "sets": 1,
             "reps": "30s",
             "isCircuitItem": true,
-            "videoUrl": "https://youtu.be/KKvRtNn904g",
-            "imageUrl": "https://i.ytimg.com/vi/KKvRtNn904g/mqdefault.jpg",
-            "notes": "Puedes hacerlo al aire libre si lo prefieres."
+            "videoUrl": "https://www.youtube.com/watch?v=r6iTJGOftHY",
+            "imageUrl": "https://i.ytimg.com/vi/r6iTJGOftHY/mqdefault.jpg",
+            "notes": "Recupera pedaleando en la misma bici."
           }
         ],
-        "notes": "Haz el descanso a ritmo suave, pero no pares.",
-        "videoUrl": "https://youtu.be/KKvRtNn904g",
-        "imageUrl": "https://i.ytimg.com/vi/KKvRtNn904g/mqdefault.jpg"
+        "notes": "6 vueltas. Haz 30 s de trabajo y 30 s suaves, sin descanso adicional. Usa la misma bicicleta en los dos tramos.",
+        "videoUrl": "https://www.youtube.com/watch?v=T4xdxoA4UzY",
+        "imageUrl": "https://i.ytimg.com/vi/T4xdxoA4UzY/mqdefault.jpg"
       }
     ]
   },
@@ -120,7 +147,7 @@ const workoutData = {
         "sets": 2,
         "reps": "100",
         "rest": "120s",
-        "notes": "Pon el 50% de tu peso corporal y haz las máximas repeticiones.",
+        "notes": "Haz el máximo de repeticiones limpias y detente en cuanto pierdas técnica. El 100 es el marcador de máximas repeticiones del programa.",
         "videoUrl": "https://www.youtube.com/shorts/5OGBlINLP6w",
         "imageUrl": "https://i.ytimg.com/vi/5OGBlINLP6w/mqdefault.jpg"
       },
@@ -145,7 +172,8 @@ const workoutData = {
             "reps": "15",
             "rest": "90s",
             "videoUrl": "https://www.youtube.com/shorts/tNu9bm3geqY",
-            "imageUrl": "https://i.ytimg.com/vi/tNu9bm3geqY/mqdefault.jpg"
+            "imageUrl": "https://i.ytimg.com/vi/tNu9bm3geqY/mqdefault.jpg",
+            "notes": "Sin saltar. Mantén el tronco estable y utiliza un recorrido que controles sin molestias."
           }
         ],
         "notes": "",
@@ -182,12 +210,40 @@ const workoutData = {
       },
       {
         "order": 4,
-        "name": "HIIT 1:2",
+        "name": "Curl Femoral Tumbado en Máquina",
+        "isSuperset": true,
+        "items": [
+          {
+            "name": "Curl Femoral Tumbado en Máquina",
+            "subOrder": 1,
+            "sets": 3,
+            "reps": "12",
+            "isSupersetStart": true,
+            "videoUrl": "https://www.youtube.com/shorts/-VfGwgG23OM",
+            "imageUrl": "https://i.ytimg.com/vi/-VfGwgG23OM/mqdefault.jpg"
+          },
+          {
+            "name": "Curl Martillo con Mancuernas",
+            "subOrder": 2,
+            "sets": 3,
+            "reps": "12",
+            "rest": "90s",
+            "videoUrl": "https://youtu.be/fcFsPoJY9lg",
+            "imageUrl": "https://i.ytimg.com/vi/fcFsPoJY9lg/mqdefault.jpg"
+          }
+        ],
+        "notes": "",
+        "videoUrl": "https://www.youtube.com/shorts/-VfGwgG23OM",
+        "imageUrl": "https://i.ytimg.com/vi/-VfGwgG23OM/mqdefault.jpg"
+      },
+      {
+        "order": 5,
+        "name": "HIIT 1:1",
         "isSuperset": true,
         "circuitDetails": {
-          "totalRounds": 2,
-          "restBetweenExercisesSeconds": 60,
-          "restBetweenRoundsSeconds": 60
+          "totalRounds": 6,
+          "restBetweenExercisesSeconds": 0,
+          "restBetweenRoundsSeconds": 0
         },
         "items": [
           {
@@ -211,7 +267,7 @@ const workoutData = {
             "notes": ""
           }
         ],
-        "notes": "Haz el descanso a ritmo suave, pero no pares.",
+        "notes": "6 vueltas. Haz 30 s de trabajo y 30 s suaves, sin descanso adicional. Usa la misma bicicleta en los dos tramos.",
         "videoUrl": "https://www.youtube.com/watch?v=T4xdxoA4UzY",
         "imageUrl": "https://i.ytimg.com/vi/T4xdxoA4UzY/mqdefault.jpg"
       }
@@ -223,7 +279,7 @@ const workoutData = {
       {
         "order": 1,
         "name": "Curl Scott con Barra Z",
-        "sets": 3,
+        "sets": 4,
         "reps": "10",
         "rest": "90s",
         "notes": "",
@@ -233,7 +289,7 @@ const workoutData = {
       {
         "order": 2,
         "name": "Fondos en Paralelas con Peso Corporal",
-        "sets": 3,
+        "sets": 4,
         "reps": "10",
         "rest": "90s",
         "notes": "Utiliza la máquina asistida o banda elástica si lo necesitas. ",
@@ -310,12 +366,12 @@ const workoutData = {
       },
       {
         "order": 5,
-        "name": "HIIT 1:2",
+        "name": "HIIT 1:1",
         "isSuperset": true,
         "circuitDetails": {
-          "totalRounds": 2,
-          "restBetweenExercisesSeconds": 60,
-          "restBetweenRoundsSeconds": 60
+          "totalRounds": 6,
+          "restBetweenExercisesSeconds": 0,
+          "restBetweenRoundsSeconds": 0
         },
         "items": [
           {
@@ -338,7 +394,7 @@ const workoutData = {
             "notes": ""
           }
         ],
-        "notes": "",
+        "notes": "6 vueltas. Haz 30 s de trabajo y 30 s suaves, sin descanso adicional. Usa el remo en el tramo fuerte con espalda estable y la bicicleta a ritmo suave. Si no están juntas, haz ambos ritmos en bici.",
         "videoUrl": "https://www.youtube.com/watch?v=kX7ccUa7Nwc",
         "imageUrl": "https://i.ytimg.com/vi/kX7ccUa7Nwc/mqdefault.jpg"
       }
@@ -675,6 +731,14 @@ const exerciseAlternatives = {
       "videoUrl": "https://www.youtube.com/shorts/48CmkF61E7M",
       "imageUrl": "https://i.ytimg.com/vi/48CmkF61E7M/mqdefault.jpg",
       "notes": "Ajusta el asiento y mantén la espalda apoyada. Empuja por encima de la cabeza con control, sin compensar arqueando la zona lumbar."
+    }
+  ],
+  "Curl Femoral Tumbado en Máquina": [
+    {
+      "name": "Curl Femoral Sentado en Máquina",
+      "videoUrl": "https://www.youtube.com/shorts/2fXW4I08ov4",
+      "imageUrl": "https://i.ytimg.com/vi/2fXW4I08ov4/mqdefault.jpg",
+      "notes": ""
     }
   ],
   "Curl Scott con Barra Z": [
