@@ -1,5 +1,6 @@
 // Titulo: P24_4D_TorPier_FUERZA_VOL_2_FEM_V2
-// Notas: Adaptación temporal 14/12/2026 a DOS sesiones Fullbody A/B para vacaciones. Sin pectoral directo; prioridad glúteo y abdomen. Se conservan las dosis de los movimientos seleccionados. Regresar a la distribución de cuatro días tras vacaciones cuando lo confirme Iván.
+// Notas: P24 V2 FEM de vacaciones, dos sesiones Fullbody A y B con prioridad de glúteo y abdomen, sin pectoral directo. La sexta serie de hip thrust y sentadilla es de 20 repeticiones con menos peso. Activación de glúteo en B en lugar de aducción. Mantener el resto y el control técnico.
+
 const workoutData = {
   "dia1": {
     "name": "Fullbody A — glúteo y torso",
@@ -29,10 +30,10 @@ const workoutData = {
       {
         "order": 3,
         "name": "Hip Thrust en Máquina",
-        "sets": 5,
-        "reps": "10",
+        "sets": 6,
+        "reps": "10,10,10,10,10,20",
         "rest": "120s",
-        "notes": "Ajusta el apoyo y el cinturón o rodillo de la máquina sobre la cadera. Eleva la cadera con control, contrae el glúteo arriba sin arquear la zona lumbar y baja sin rebotes. Adaptación temporal de Navidad: conservar control y margen; progresar solo si completa todas las series con técnica estable.",
+        "notes": "Ajusta el apoyo y el cinturón o rodillo de la máquina sobre la cadera. Eleva la cadera con control, contrae el glúteo arriba sin arquear la zona lumbar y baja sin rebotes. Adaptación temporal de Navidad: conservar control y margen; progresar solo si completa todas las series con técnica estable. En la sexta serie baja la carga para completar 20 repeticiones controladas y deja dos en reserva. Respeta el descanso completo antes de empezar.",
         "videoUrl": "https://www.youtube.com/watch?v=BhoKmsSZNGM",
         "imageUrl": "https://i.ytimg.com/vi/BhoKmsSZNGM/mqdefault.jpg"
       },
@@ -83,13 +84,13 @@ const workoutData = {
     "exercises": [
       {
         "order": 1,
-        "name": "Aducción de Piernas en Máquina",
+        "name": "Abducción de Glúteo Unilat en el Suelo",
         "sets": 2,
         "reps": "12",
         "rest": "30s",
-        "notes": "Calentamiento específico; carga ligera. Adaptación temporal de Navidad: conservar control y margen; progresar solo si completa todas las series con técnica estable.",
-        "videoUrl": "https://www.youtube.com/shorts/7TPklhKZRrc",
-        "imageUrl": "https://i.ytimg.com/vi/7TPklhKZRrc/mqdefault.jpg",
+        "notes": "Activación suave de glúteo antes de la sentadilla. Haz las 12 repeticiones de cada lado sin girar la pelvis.",
+        "videoUrl": "https://youtu.be/TY5nZehvOhU?si=c3yMrpjxVKgMh7jG",
+        "imageUrl": "https://i.ytimg.com/vi/TY5nZehvOhU/mqdefault.jpg",
         "isWarmup": true
       },
       {
@@ -106,10 +107,10 @@ const workoutData = {
       {
         "order": 3,
         "name": "Sentadilla Trasera en Multipower",
-        "sets": 5,
-        "reps": "6,8,8,8,8",
+        "sets": 6,
+        "reps": "6,8,8,8,8,20",
         "rest": "150s",
-        "notes": "Primera serie pesada; reduce un 8-10% para las 4 series back-off. Mantén RIR 1-2. Adaptación temporal de Navidad: conservar control y margen; progresar solo si completa todas las series con técnica estable.",
+        "notes": "Primera serie pesada; reduce un 8-10% para las 4 series back-off. Mantén RIR 1-2. Adaptación temporal de Navidad: conservar control y margen; progresar solo si completa todas las series con técnica estable. En la sexta serie baja la carga para completar 20 repeticiones controladas y deja dos en reserva. Respeta el descanso completo antes de empezar.",
         "videoUrl": "https://youtu.be/la-dqygoIuk",
         "imageUrl": "https://i.ytimg.com/vi/la-dqygoIuk/mqdefault.jpg"
       },
@@ -156,4 +157,5 @@ const workoutData = {
     ]
   }
 };
+
 const exerciseAlternatives = {};
