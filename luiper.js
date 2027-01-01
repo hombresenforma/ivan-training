@@ -108,7 +108,7 @@ const workoutData = {
                         subOrder: 3,
                         sets: 3,
                         reps: "15",
-                        rest: "60s",
+                        rest: "120s",
                         videoUrl: "https://www.youtube.com/shorts/GHLO76YCyHE",
                         imageUrl: "https://i.ytimg.com/vi/GHLO76YCyHE/mqdefault.jpg"
                     }
